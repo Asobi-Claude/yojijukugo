@@ -1,9 +1,10 @@
 import { route } from './router.js';
 import { h } from './lib/dom.js';
 import * as home from './screens/home.js';
+import * as word from './screens/detail.js';
 
 const root = document.getElementById('app');
-const screens = { home };
+const screens = { home, word };
 
 const ICONS = {
   home: 'M4 11l8-7 8 7v9h-5v-6H9v6H4z',
