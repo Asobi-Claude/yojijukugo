@@ -73,3 +73,12 @@ node scripts/validate.mjs --status
 ## このあとの流れ
 
 あなたが書いたものは `draft` のまま、Claude が参照資料と照らして確認し、誤りを直す。次に利用者が読んで確認し、`reviewed` に変わった語だけがアプリに出る。
+
+---
+
+## プロジェクトの現状（Claude Code から）
+
+- アプリ本体（ホーム、詳細、さがす、記録と復習、オフライン対応）は実装済み。`feat/app` ブランチ。
+- 確認済み（`reviewed`）の語は見本の1語のみ。収集が進むと、`draft` の語を Claude が確認して `reviewed` にする。
+- 次のタスク: (1) Antigravity で36語を `draft` で収集、(2) Claude が参照資料と照らして確認・修正、(3) 利用者が読んで承認、(4) GitHub に push して Pages で公開。
+- 開発コマンド: `node --test tests/`（テスト）、`node scripts/validate.mjs --status`（データ検証）、`node scripts/build.mjs`（`dist/` を生成）、`node scripts/serve.mjs`（`http://localhost:8080`）。
