@@ -6,7 +6,7 @@
 
 四字熟語を「成り立ちまで読んで腑に落とす」スマホアプリのために、**1語1ファイルのJSON**を書く。読み手は教養を深めたい大人ひとり。クイズ用ではなく、読み物として成り立つ内容にする。
 
-担当する語は `data/assignments/gemini-1.txt` にある36語だけ。1行が `id<タブ>語<タブ>読み`。表にない語は書かない。`data/words/onko-chishin.json` は見本なので、書き換えない。
+担当する語は、割り当てられた1つの表（`data/assignments/gemini-1.txt`、`gemini-2.txt`、`gemini-3.txt` のいずれか。利用者が指定する）にある語だけ。合計100語を3つの表に分けてあり、別々のセッションが並行して書く。1行が `id<タブ>語<タブ>読み`。自分の表にない語は書かない。`data/words/onko-chishin.json` は見本なので、書き換えない。
 
 ## 最優先の禁止事項（先に読む）
 
@@ -38,7 +38,7 @@
 | `usage.notes` | 使い方のコツ。誤解されやすい点 |
 | `usage.mistakes` | 誤用、書き間違い、読み間違い。なければ空配列 |
 | `confusables` | 混同しやすい語。`{ "word": 語, "note": 違いの説明 }`。なければ空配列 |
-| `related` | 関連する語の `id`（担当表または既存の語にあるもののみ）。なければ空配列 |
+| `related` | 関連する語の `id`（3つの担当表のどこかにあるものか、既存の語のみ）。なければ空配列 |
 | `refs` | 参照した資料。`{ "title": 資料名, "url": URL }`。**実際に開いて内容を確認したもの**だけ |
 | `uncertain` | 確認が取れていない点、諸説ある点を1行ずつ。なければ空配列 |
 | `status` | 必ず `"draft"` |
@@ -57,9 +57,9 @@
 
 ## 作業の進め方
 
-1. 担当表を上から順に、5語ずつ書く。
+1. 自分の担当表を上から順に、5語ずつ書く。
 2. 5語ごとに `node scripts/validate.mjs` を実行する。エラーが出たら直してから次へ進む。
-3. 全36語を書き終えたら、もう一度 `node scripts/validate.mjs --status` を実行する。`draft: 36`（見本の1語が reviewed）で、エラー0なら完了。
+3. 担当の全語を書き終えたら、もう一度 `node scripts/validate.mjs --status` を実行する。`draft` の数が自分の担当の語数だけ増えていて（ほかのセッションの分も混ざる）、エラー0なら完了。
 4. 完了したら、確認できなかった項目の多い語を、短い一覧にして報告する（語、何が確認できなかったか）。
 
 ## 検証コマンド
@@ -80,7 +80,7 @@ node scripts/validate.mjs --status
 
 - アプリ本体（ホーム、詳細、さがす、記録と復習、オフライン対応）は実装済み。`feat/app` ブランチ。
 - 確認済み（`reviewed`）の語は見本の1語のみ。収集が進むと、`draft` の語を Claude が確認して `reviewed` にする。
-- 次のタスク: (1) Antigravity で36語を `draft` で収集、(2) Claude が参照資料と照らして確認・修正、(3) 利用者が読んで承認、(4) GitHub に push して Pages で公開。
+- 次のタスク: (1) Antigravity で、3つの割り当て表の合計100語を `draft` で収集（表ごとに別セッションで並行）、(2) Claude が参照資料と照らして確認・修正、(3) 利用者が読んで承認、(4) GitHub に push して Pages で公開。
 - 開発コマンド: `node --test tests/`（テスト）、`node scripts/validate.mjs --status`（データ検証）、`node scripts/build.mjs`（`dist/` を生成）、`node scripts/serve.mjs`（`http://localhost:8080`）。
 
 ## 検証の補足（2026-12-05）
