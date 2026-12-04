@@ -69,3 +69,32 @@ test('statusがdraft/reviewed以外ならエラー', () => {
 test('usage.examplesが空ならエラー', () => {
   assert.ok(errs({ usage: { examples: [], notes: [], mistakes: [] } }).some((e) => e.includes('examples')));
 });
+
+test('uncertain が無ければエラー（詳細画面が落ちるため）', () => {
+  const w = valid(); delete w.uncertain;
+  assert.ok(validateWord(w, ctx).some((e) => e.includes('uncertain')));
+});
+test('usage.notes と usage.mistakes は配列が必要', () => {
+  const w = valid(); delete w.usage.notes; delete w.usage.mistakes;
+  const e = validateWord(w, ctx);
+  assert.ok(e.some((m) => m.includes('usage.notes')));
+  assert.ok(e.some((m) => m.includes('usage.mistakes')));
+});
+test('related と confusables は配列が必要', () => {
+  assert.ok(errs({ related: {} }).some((e) => e.includes('related')));
+  assert.ok(errs({ confusables: 'x' }).some((e) => e.includes('confusables')));
+  assert.ok(errs({ confusables: [{ word: '' }] }).some((e) => e.includes('confusables')));
+});
+test('refs の各要素は title と http(s) の url が必要', () => {
+  assert.ok(errs({ refs: [{}] }).some((e) => e.includes('refs')));
+  assert.ok(errs({ refs: [''] }).some((e) => e.includes('refs')));
+  assert.ok(errs({ refs: [{ title: 't', url: 'javascript:alert(1)' }] }).some((e) => e.includes('refs')));
+  assert.ok(errs({ refs: [{ title: '', url: 'https://example.com' }] }).some((e) => e.includes('refs')));
+});
+test('draft でも refs の中身が不正ならエラー', () => {
+  assert.ok(errs({ status: 'draft', refs: [{}] }).some((e) => e.includes('refs')));
+});
+test('source.original のキー欠落は uncertain が空ならエラー', () => {
+  const s = valid().source; delete s.original;
+  assert.ok(errs({ source: s }).some((e) => e.includes('original')));
+});

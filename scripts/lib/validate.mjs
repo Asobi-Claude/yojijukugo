@@ -5,6 +5,9 @@ const ID = /^[a-z]+(-[a-z]+)*$/;
 const STATUSES = ['draft', 'reviewed'];
 const isStr = (v) => typeof v === 'string' && v.trim() !== '';
 const isArr = (v) => Array.isArray(v);
+const isStrArr = (v) => isArr(v) && v.every(isStr);
+const isHttp = (u) => typeof u === 'string' && /^https?:\/\/\S+$/.test(u);
+const isRef = (r) => r && typeof r === 'object' && isStr(r.title) && isHttp(r.url);
 
 export function validateWord(w, { themes, filename }) {
   const e = [];
@@ -25,14 +28,23 @@ export function validateWord(w, { themes, filename }) {
   const ex = w.usage?.examples;
   if (!isArr(ex) || ex.length < 1 || !ex.every(isStr)) e.push('usage.examples は1つ以上必要');
 
+  if (!isStrArr(w.usage?.notes)) e.push('usage.notes は文字列の配列にする（なければ空配列）');
+  if (!isStrArr(w.usage?.mistakes)) e.push('usage.mistakes は文字列の配列にする（なければ空配列）');
+  if (!isStrArr(w.uncertain)) e.push('uncertain は文字列の配列にする（なければ空配列）');
+  if (!isArr(w.confusables) || !w.confusables.every((c) => c && isStr(c.word) && isStr(c.note))) e.push('confusables は {word, note} の配列にする（なければ空配列）');
+  if (!isStrArr(w.related)) e.push('related は id の配列にする（なければ空配列）');
+  if (!isArr(w.refs) || !w.refs.every(isRef)) e.push('refs は {title, url(http/https)} の配列にする');
+
   if (!STATUSES.includes(w.status)) e.push('status は draft か reviewed');
 
   const unc = isArr(w.uncertain) ? w.uncertain : [];
   if (w.source !== null && w.source !== undefined) {
     if (!isStr(w.source.work)) e.push('source.work が空');
-    if (w.source.original === null && unc.length === 0) e.push('source.original が null のときは uncertain に理由を書く');
+    const o = w.source.original;
+    if (o !== null && !isStr(o)) e.push('source.original は文字列か null にする（キーを省略しない）');
+    if (o == null && unc.length === 0) e.push('source.original が null のときは uncertain に理由を書く');
   }
 
-  if (w.status === 'reviewed' && (!isArr(w.refs) || w.refs.length < 1)) e.push('reviewed には refs が1つ以上必要');
+  if (w.status === 'reviewed' && isArr(w.refs) && w.refs.length < 1) e.push('reviewed には refs が1つ以上必要');
   return e;
 }

@@ -5,7 +5,7 @@ self.addEventListener('install', (e) => {
   const base = self.registration.scope;
   e.waitUntil(
     caches.open(CACHE)
-      .then((c) => c.addAll(['./', ...FILES].map((f) => new URL(f, base).href)))
+      .then((c) => c.addAll(['./', ...FILES].map((f) => new Request(new URL(f, base).href, { cache: 'reload' }))))
       .then(() => self.skipWaiting())
   );
 });

@@ -20,3 +20,8 @@ test('実際のsw.jsテンプレートに置換点が1つずつある', () => {
   assert.equal(src.split('__BUILD_ID__').length - 1, 1);
   assert.equal(src.split('__FILES__').length - 1, 1);
 });
+
+test('事前キャッシュはHTTPキャッシュを使わず取得し直す（古いファイルを新キャッシュに入れない）', () => {
+  const src = readFileSync(new URL('../src/sw.js', import.meta.url), 'utf8');
+  assert.match(src, /cache:\s*'reload'/);
+});

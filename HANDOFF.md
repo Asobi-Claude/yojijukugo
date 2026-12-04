@@ -82,3 +82,7 @@ node scripts/validate.mjs --status
 - 確認済み（`reviewed`）の語は見本の1語のみ。収集が進むと、`draft` の語を Claude が確認して `reviewed` にする。
 - 次のタスク: (1) Antigravity で36語を `draft` で収集、(2) Claude が参照資料と照らして確認・修正、(3) 利用者が読んで承認、(4) GitHub に push して Pages で公開。
 - 開発コマンド: `node --test tests/`（テスト）、`node scripts/validate.mjs --status`（データ検証）、`node scripts/build.mjs`（`dist/` を生成）、`node scripts/serve.mjs`（`http://localhost:8080`）。
+
+## 検証の補足（2026-12-05）
+
+検証は次の項目を必須にしている。値がなくても、キー自体は省略しない（空配列か `null` にする）: `usage.notes`、`usage.mistakes`、`uncertain`、`confusables`、`related`、`refs`、`source.original`。`refs` の各要素は `title` と `https://` で始まる `url` が必要。確認できた資料がなければ `refs` は空配列にする。
