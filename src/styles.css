@@ -76,3 +76,10 @@ button { font: inherit; cursor: pointer; }
 .hit:last-child { border-bottom: 1px solid var(--line); }
 .hit-top { display: flex; align-items: baseline; gap: 10px; }
 .hit-word { font-family: var(--serif); font-size: 20px; font-weight: 700; letter-spacing: .06em; }
+
+.choices { display: flex; gap: 10px; flex-wrap: wrap; }
+.choices[hidden], .review-answer[hidden], .btn[hidden] { display: none; }
+.dtitle.small { font-size: 40px; }
+.review-answer { display: flex; flex-direction: column; gap: 12px; }
+.notice { display: flex; justify-content: space-between; align-items: center; min-height: 44px; border: 1px solid var(--indigo); padding: 12px 16px; color: var(--indigo); font-weight: 700; font-size: 14px; }
+.done { color: var(--indigo); font-size: 13px; font-weight: 700; }

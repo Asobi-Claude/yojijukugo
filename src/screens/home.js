@@ -1,5 +1,7 @@
 import { h } from '../lib/dom.js';
 import { pickDaily } from '../lib/daily.js';
+import { getLog } from '../lib/state.js';
+import { dueWords } from '../lib/review.js';
 
 const weekday = '日月火水木金土';
 const today = () => {
@@ -12,6 +14,9 @@ export function render(root, ctx) {
   root.append(
     h('div', { class: 'row' }, h('h1', { class: 'app-title' }, '四字熟語'), h('span', { class: 'sub' }, today()))
   );
+
+  const due = dueWords(getLog(), Date.now()).filter((x) => words.has(x));
+  if (due.length) root.append(h('a', { class: 'notice', href: '#/log' }, h('span', {}, `復習する語が${due.length}語あります`), h('span', {}, '›')));
 
   const id = pickDaily(index.daily, new Date());
   const w = id && words.get(id);

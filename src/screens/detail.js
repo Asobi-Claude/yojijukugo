@@ -1,5 +1,7 @@
 import { h } from '../lib/dom.js';
 import { relatedLinks } from '../lib/related.js';
+import { getLog, updateLog } from '../lib/state.js';
+import { markRead } from '../lib/review.js';
 
 const para = (t) => h('p', { class: 'body-serif' }, t);
 
@@ -50,5 +52,13 @@ export function render(root, ctx, r) {
     root.append(h('aside', { class: 'uncertain' }, h('b', {}, '諸説・要確認'), h('ul', {}, w.uncertain.map((u) => h('li', {}, u)))));
   }
 
-  root.append(h('button', { class: 'btn block', id: 'mark-read', type: 'button' }, '読んだ語に加える'));
+  const already = !!getLog()[w.id];
+  const msg = h('div', { class: 'done', 'aria-live': 'polite' }, already ? '読んだ語に加えてあります。' : '');
+  const btn = h('button', { class: 'btn block', id: 'mark-read', type: 'button', hidden: already }, '読んだ語に加える');
+  btn.addEventListener('click', () => {
+    const saved = updateLog(markRead(getLog(), w.id, Date.now()));
+    msg.textContent = saved ? '読んだ語に加えました。明日から復習に出ます。' : 'この端末では記録を保存できません。';
+    btn.hidden = true;
+  });
+  root.append(btn, msg);
 }
