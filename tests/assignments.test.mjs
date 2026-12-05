@@ -10,11 +10,11 @@ const byFile = Object.fromEntries(
 );
 const rows = Object.values(byFile).flat();
 
-test('割り当て表は6つに分かれている', () => assert.deepEqual(files, ['gemini-1.txt', 'gemini-2.txt', 'gemini-3.txt', 'gemini-4.txt', 'gemini-5.txt', 'gemini-6.txt']));
+test('割り当て表は9つに分かれている', () => assert.deepEqual(files, ['gemini-1.txt', 'gemini-2.txt', 'gemini-3.txt', 'gemini-4.txt', 'gemini-5.txt', 'gemini-6.txt', 'gemini-7.txt', 'gemini-8.txt', 'gemini-9.txt']));
 test('1ファイルは30〜100語', () => {
   for (const [f, r] of Object.entries(byFile)) assert.ok(r.length >= 30 && r.length <= 100, `${f}: ${r.length}`);
 });
-test('合計400語', () => assert.equal(rows.length, 400));
+test('合計700語', () => assert.equal(rows.length, 700));
 test('全行が3列', () => assert.ok(rows.every((r) => r.length === 3)));
 test('idが全ファイルを通して重複しない', () => assert.equal(new Set(rows.map((r) => r[0])).size, rows.length));
 test('wordが全ファイルを通して重複しない', () => assert.equal(new Set(rows.map((r) => r[1])).size, rows.length));
