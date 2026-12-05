@@ -43,5 +43,5 @@
   "uncertain": [
     "特定の漢籍に出典はなく、「平凡」の二字をそれぞれ重ねて強調した表現であるため、source は null とした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

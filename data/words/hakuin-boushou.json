@@ -44,5 +44,5 @@
   "uncertain": [
     "特定の漢籍に出典はなく、「博引」「旁証」の漢語結合として定着した四字熟語であるため、source は null とした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,9 @@
   "word": "刎頸之交",
   "reading": "ふんけいのまじわり",
   "meaning": "その友のためであれば、たとえ自分の首をはねられても悔いないほど、生死を共にするきわめて親密な交友関係のこと。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "史記",
     "section": "廉頗藺相如列伝",
@@ -32,7 +34,10 @@
       "note": "幼いころから一緒に遊んで育った親友（幼なじみ）。刎頸之交は幼なじみに限らず、命を懸けられるほどの深い信頼と友情を指す。"
     }
   ],
-  "related": ["chikuba-notomo", "ichiren-takusho"],
+  "related": [
+    "chikuba-notomo",
+    "ichiren-takusho"
+  ],
   "refs": [
     {
       "title": "史記/卷081（中国語版Wikisource）",
@@ -44,5 +49,5 @@
     }
   ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

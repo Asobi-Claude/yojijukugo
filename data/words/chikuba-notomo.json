@@ -3,7 +3,9 @@
   "word": "竹馬之友",
   "reading": "ちくばのとも",
   "meaning": "幼いころから一緒に遊んで育った親しい友人。幼なじみのこと。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "晋書",
     "section": "殷浩伝",
@@ -32,7 +34,9 @@
       "note": "首をはねられても悔いないほど命を懸けられる親密な友情。竹馬之友は幼少期から共に育った幼なじみの友情を指す。"
     }
   ],
-  "related": ["funkeino-majiwari"],
+  "related": [
+    "funkeino-majiwari"
+  ],
   "refs": [
     {
       "title": "晉書/卷077（中国語版Wikisource）",
@@ -44,5 +48,5 @@
     }
   ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

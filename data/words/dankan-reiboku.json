@@ -47,5 +47,5 @@
   "uncertain": [
     "特定の漢籍に直接の初出がある故事成語ではなく、古文書や筆跡の断片を指す漢語から定着した表現であるため source を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

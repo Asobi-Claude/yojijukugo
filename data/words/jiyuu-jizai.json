@@ -47,5 +47,5 @@
   "uncertain": [
     "仏教経典（『月燈三昧経』など）や禅語録（『臨済録』など）に由来する仏教語・禅語であり、漢籍を出典とするものではないため source を null とした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

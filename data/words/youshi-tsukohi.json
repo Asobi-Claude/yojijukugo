@@ -3,7 +3,10 @@
   "word": "羊質虎皮",
   "reading": "ようしつこひ",
   "meaning": "外見だけは立派で強そうに見えるが、中身や実力がまったく伴っていない見かけ倒しのたとえ。",
-  "themes": ["判断と心構え", "人間関係"],
+  "themes": [
+    "判断と心構え",
+    "人間関係"
+  ],
   "source": {
     "work": "法言",
     "section": "吾子篇",
@@ -32,7 +35,10 @@
       "note": "名前や形ばかりで実質が伴わないこと。羊質虎皮はとくに「威勢のよい外見に対して中身が弱く臆病である」対比を鮮やかに描く。"
     }
   ],
-  "related": ["yuumei-mujitsu", "koka-koi"],
+  "related": [
+    "yuumei-mujitsu",
+    "koka-koi"
+  ],
   "refs": [
     {
       "title": "羊質虎皮（コトバンク / デジタル大辞泉）",
@@ -42,5 +48,5 @@
   "uncertain": [
     "『法言』吾子篇の該当原文は一次テキストでの直接照合が未完了のため original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

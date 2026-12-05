@@ -3,7 +3,10 @@
   "word": "直情径行",
   "reading": "ちょくじょうけいこう",
   "meaning": "感情を抑えたり周囲への配慮を巡らせたりせず、思ったままを率直に行動や言葉へ表すこと。",
-  "themes": ["人間関係", "判断と心構え"],
+  "themes": [
+    "人間関係",
+    "判断と心構え"
+  ],
   "source": {
     "work": "礼記",
     "section": "檀弓下",
@@ -32,7 +35,9 @@
       "note": "周囲を顧みず目的に向かってがむしゃらに突き進むこと。直情径行は感情の赴くままに率直に言動へ表す気質に焦点がある。"
     }
   ],
-  "related": ["chinchaku-reisei"],
+  "related": [
+    "chinchaku-reisei"
+  ],
   "refs": [
     {
       "title": "禮記/檀弓下（中国語版Wikisource）",
@@ -44,5 +49,5 @@
     }
   ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

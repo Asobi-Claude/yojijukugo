@@ -3,7 +3,10 @@
   "word": "仁者無敵",
   "reading": "じんしゃむてき",
   "meaning": "深い思いやりと仁愛をもって人に接する者には、誰も恨みや敵意を抱かず心から従うため、敵対する相手が存在しないということ。",
-  "themes": ["人間関係", "戦いと勝負"],
+  "themes": [
+    "人間関係",
+    "戦いと勝負"
+  ],
   "source": {
     "work": "孟子",
     "section": "梁恵王上",
@@ -32,7 +35,10 @@
       "note": "世の中に敵う相手がいないほど強いこと。仁者無敵は武勇の強さではなく仁愛の徳によって敵がいなくなる境地を指す。"
     }
   ],
-  "related": ["koutei-chuushin", "isshidou-jin"],
+  "related": [
+    "koutei-chuushin",
+    "isshidou-jin"
+  ],
   "refs": [
     {
       "title": "孟子/梁惠王上（中国語版Wikisource）",
@@ -44,5 +50,5 @@
     }
   ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

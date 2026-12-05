@@ -47,5 +47,5 @@
   "uncertain": [
     "特定の漢籍に直接の出典はなく、「一挙」と「一動」の組み合わせによって定着した語であるため、source を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

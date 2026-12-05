@@ -49,5 +49,5 @@
   "uncertain": [
     "特定の漢籍に出典はなく、「品行」「方正」という漢語が結び付いて定着した四字熟語であるため、source は null とした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

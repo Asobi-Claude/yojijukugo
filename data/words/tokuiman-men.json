@@ -47,5 +47,5 @@
   "uncertain": [
     "特定の漢籍に出典はなく、「得意」「満面」の結合から日本で定着した四字熟語とされるため、source は null とした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

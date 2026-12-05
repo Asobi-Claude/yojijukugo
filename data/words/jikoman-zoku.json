@@ -44,5 +44,5 @@
   "uncertain": [
     "特定の漢籍に出典を持たない近代の漢語表現（西洋語の訳語や近代的な個の意識の広がりとともに定着したとされる）であるため source を null とした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

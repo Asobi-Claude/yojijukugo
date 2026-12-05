@@ -3,7 +3,9 @@
   "word": "同病相憐",
   "reading": "どうびょうあいあわれむ",
   "meaning": "同じ病気や同じ苦しみ・悩みを抱える者同士は、互いのつらさがよくわかるため自然と寄り添い同情し合うこと。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "呉越春秋",
     "section": "闔閭内伝",
@@ -32,7 +34,10 @@
       "note": "仲の悪い者同士が同じ場に居合わせること、また危機で協力すること。同病相憐は同じ苦しみを抱える者同士の共感と同情を指す。"
     }
   ],
-  "related": ["gashin-shotan", "goetsu-doshu"],
+  "related": [
+    "gashin-shotan",
+    "goetsu-doshu"
+  ],
   "refs": [
     {
       "title": "同病相憐れむ（コトバンク / デジタル大辞泉）",
@@ -42,5 +47,5 @@
   "uncertain": [
     "『呉越春秋』闔閭内伝の該当原文（「同病相憐、同憂相救」）は一次テキストでの直接照合が未完了のため original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -46,5 +46,5 @@
   "uncertain": [
     "特定の漢籍出典がない近代以降の熟語であるため source を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

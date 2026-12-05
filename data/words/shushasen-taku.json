@@ -45,5 +45,5 @@
   "uncertain": [
     "特定の漢籍出典が確認できないため source を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

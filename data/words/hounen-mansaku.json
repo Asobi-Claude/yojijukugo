@@ -41,5 +41,5 @@
   "uncertain": [
     "特定の漢籍に出典はなく、日本で「豊年」と「満作」を重ねて成立した和製漢語とされるため、source は null とした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

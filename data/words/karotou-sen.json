@@ -3,7 +3,10 @@
   "word": "夏炉冬扇",
   "reading": "かろとうせん",
   "meaning": "夏の囲炉裏や冬の扇のように、時節に合わず何の役にも立たない無用の長物のたとえ。",
-  "themes": ["判断と心構え", "学びと努力"],
+  "themes": [
+    "判断と心構え",
+    "学びと努力"
+  ],
   "source": {
     "work": "論衡",
     "section": "逢遇篇",
@@ -33,7 +36,10 @@
       "note": "重陽の節句（九月九日）に遅れた翌十日の菊のように、時機に遅れて役に立たないことわざ。"
     }
   ],
-  "related": ["gofuu-juuu", "jikishou-sou"],
+  "related": [
+    "gofuu-juuu",
+    "jikishou-sou"
+  ],
   "refs": [
     {
       "title": "夏炉冬扇（コトバンク / デジタル大辞泉）",
@@ -43,5 +49,5 @@
   "uncertain": [
     "『論衡』逢遇篇の該当原文は一次テキストでの直接照合が未完了のため original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

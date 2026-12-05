@@ -3,7 +3,10 @@
   "word": "青天霹靂",
   "reading": "せいてんのへきれき",
   "meaning": "晴れ渡った青空に突然はげしい雷が鳴り響くように、まったく予想もしていなかった大事件や衝撃がにわかに起きること。",
-  "themes": ["戦いと勝負", "判断と心構え"],
+  "themes": [
+    "戦いと勝負",
+    "判断と心構え"
+  ],
   "source": {
     "work": "九月四日鶏未鳴起作",
     "section": null,
@@ -33,7 +36,10 @@
       "note": "事態がにわかに変化して一気に決着へ進むこと。青天霹靂は予兆のない突然の衝撃的な出来事そのものを指す。"
     }
   ],
-  "related": ["kyuuten-chokka", "seiten-hakujitsu"],
+  "related": [
+    "kyuuten-chokka",
+    "seiten-hakujitsu"
+  ],
   "refs": [
     {
       "title": "青天の霹靂（コトバンク）",
@@ -43,5 +49,5 @@
   "uncertain": [
     "陸游『九月四日鶏未鳴起作』の該当原文（「正如久蟄竜、青天飛霹靂」）は一次テキストでの直接照合が未完了のため original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

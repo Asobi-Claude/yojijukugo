@@ -3,7 +3,9 @@
   "word": "容貌魁偉",
   "reading": "ようぼうかいい",
   "meaning": "顔立ちや体格が人並み外れて大きく、たくましく堂々としているさま。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "後漢書",
     "section": "郭太伝",
@@ -43,5 +45,5 @@
   "uncertain": [
     "『後漢書』郭太伝の該当原文は一次テキストでの直接照合が未完了のため original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

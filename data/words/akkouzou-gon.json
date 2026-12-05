@@ -40,5 +40,5 @@
   "uncertain": [
     "特定の漢籍に出典がある故事成語ではなく、仏教の十悪に由来する「悪口」と「雑言」を重ねた熟語であるため source を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

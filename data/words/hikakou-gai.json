@@ -3,7 +3,10 @@
   "word": "悲歌慷慨",
   "reading": "ひかこうがい",
   "meaning": "世の不正や自らの不遇、運命の非情さを深く憤り嘆いて、悲痛な歌を歌うこと。",
-  "themes": ["戦いと勝負", "人間関係"],
+  "themes": [
+    "戦いと勝負",
+    "人間関係"
+  ],
   "source": {
     "work": "史記",
     "section": "項羽本紀",
@@ -32,7 +35,10 @@
       "note": "ひどく腹を立てて嘆くこと。悲歌慷慨はさらに悲壮な詩歌を口ずさむような劇的・抒情的な響きがある。"
     }
   ],
-  "related": ["shimen-soka", "kendo-chorai"],
+  "related": [
+    "shimen-soka",
+    "kendo-chorai"
+  ],
   "refs": [
     {
       "title": "悲歌慷慨（コトバンク / デジタル大辞泉）",
@@ -42,5 +48,5 @@
   "uncertain": [
     "『史記』項羽本紀の該当原文（「於是項王乃悲歌忼慨」等）は「慷／忼」の異体字を含め一次テキスト照合が未完了のため original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

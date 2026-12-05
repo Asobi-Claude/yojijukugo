@@ -50,5 +50,5 @@
     "特定の漢籍に出典はなく、近代以降の日本で定着した語であるため source は null にした。",
     "確認済みの外部参照URLがないため refs は空配列にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

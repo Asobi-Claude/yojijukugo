@@ -45,5 +45,5 @@
   "uncertain": [
     "特定の漢籍に出典はなく、律令制の罪名「悪逆」と漢語「無道」が結びついて日本で定着した語であるため、source を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

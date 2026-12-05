@@ -53,5 +53,5 @@
   "uncertain": [
     "特定の漢籍の故事に由来する語ではなく、漢語の「多事」「多難」を組み合わせて定着した表現であるため source を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

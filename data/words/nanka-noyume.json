@@ -3,7 +3,9 @@
   "word": "南柯之夢",
   "reading": "なんかのゆめ",
   "meaning": "どれほど盛大な栄華を極めても、醒めてみれば一瞬の夢のようにむなしくはかないということ。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": {
     "work": "南柯太守伝",
     "section": null,
@@ -33,7 +35,10 @@
       "note": "青年・盧生が道士の枕で眠り五十年の栄華を夢見たが、目覚めると炊いていた粟がまだ煮えていなかったという『枕中記』の故事。南柯之夢と対で語られる。"
     }
   ],
-  "related": ["eiko-seisui", "shogyo-mujo"],
+  "related": [
+    "eiko-seisui",
+    "shogyo-mujo"
+  ],
   "refs": [
     {
       "title": "南柯太守傳（中国語版Wikisource）",
@@ -47,5 +52,5 @@
   "uncertain": [
     "物語全体のあらすじに基づく故事成語であり特定の単一短句を抜き出した語ではないため、source.original・yomikudashi は null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

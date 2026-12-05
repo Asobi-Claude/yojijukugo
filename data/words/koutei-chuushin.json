@@ -3,7 +3,10 @@
   "word": "孝悌忠信",
   "reading": "こうていちゅうしん",
   "meaning": "親への孝行、兄や年長者への敬愛、まごころからの忠義、約束を違えない信義という、儒教が重んじる四つの大切な徳目のこと。",
-  "themes": ["人間関係", "学びと努力"],
+  "themes": [
+    "人間関係",
+    "学びと努力"
+  ],
   "source": {
     "work": "孟子",
     "section": "梁恵王上",
@@ -32,7 +35,10 @@
       "note": "儒教で重んじる四つの徳（これに信を加えて五常）。孝悌忠信は家庭や社会での具体的な人間関係における実践道徳を並べた語。"
     }
   ],
-  "related": ["jinsha-muteki", "danihou-shoku"],
+  "related": [
+    "jinsha-muteki",
+    "danihou-shoku"
+  ],
   "refs": [
     {
       "title": "孟子/梁惠王上（中国語版Wikisource）",
@@ -40,5 +46,5 @@
     }
   ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }
