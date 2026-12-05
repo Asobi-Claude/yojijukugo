@@ -15,12 +15,14 @@ if (problems.length) {
   process.exit(1);
 }
 
-const data = buildData(words, themes);
+// --preview: 下書きも含めて dist-preview/ に出力する（手元で読んで確認するためのもの。公開には使わない）
+const preview = process.argv.includes('--preview');
+const data = buildData(words, themes, { includeDrafts: preview });
 const wordsJson = JSON.stringify(data.words);
 const version = createHash('sha256').update(wordsJson).digest('hex').slice(0, 8);
 const index = { sources: data.sources, themes: data.themes, daily: data.daily, version };
 
-const dist = join(root, 'dist');
+const dist = join(root, preview ? 'dist-preview' : 'dist');
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(join(dist, 'data'), { recursive: true });
 if (existsSync(join(root, 'src'))) cpSync(join(root, 'src'), dist, { recursive: true });

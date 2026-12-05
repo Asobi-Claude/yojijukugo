@@ -18,6 +18,7 @@ export function render(root, ctx, r) {
   root.append(
     h('div', { class: 'row' }, back, h('span', { class: 'sub' }, s ? `${s.work}${s.section ? ' ・ ' + s.section : ''}` : '')),
     h('header', { class: 'dhead' },
+      w.status === 'draft' ? h('div', { class: 'eyebrow', style: 'color:#B5362B' }, '【下書き・未確認】') : null,
       h('div', { class: 'eyebrow' }, s ? s.work : '出典は漢籍ではありません'),
       h('h1', { class: 'dtitle', lang: 'ja' }, w.word),
       h('div', { class: 'sub' }, w.reading),

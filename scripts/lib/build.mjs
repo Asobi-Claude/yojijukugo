@@ -1,7 +1,7 @@
 const byId = (a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 
-export function buildData(allWords, themeNames) {
-  const words = allWords.filter((w) => w.status === 'reviewed').sort(byId);
+export function buildData(allWords, themeNames, { includeDrafts = false } = {}) {
+  const words = allWords.filter((w) => includeDrafts || w.status === 'reviewed').sort(byId);
   const daily = words.map((w) => w.id);
 
   const bySource = new Map();

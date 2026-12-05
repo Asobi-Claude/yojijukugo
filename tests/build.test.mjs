@@ -51,3 +51,7 @@ test('語が0件でも落ちない', () => {
     daily: [],
   });
 });
+test('includeDraftsを付けるとdraftも入る（確認用）', () => {
+  const r = buildData([w('b-b'), w('a-a', { status: 'draft' })], themes, { includeDrafts: true });
+  assert.deepEqual(r.words.map((x) => x.id), ['a-a', 'b-b']);
+});
