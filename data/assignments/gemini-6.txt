@@ -38,7 +38,7 @@ zentoyou-you	前途洋々	ぜんとようよう
 sossensui-han	率先垂範	そっせんすいはん
 taizan-hokuto	泰山北斗	たいざんほくと
 danron-fuuhatsu	談論風発	だんろんふうはつ
-tettou-tettei	徹頭徹尾	てっとうてってい
+tettou-tetsubi	徹頭徹尾	てっとうてつび
 doushoui-mu	同床異夢	どうしょういむ
 naijuu-gaigou	内柔外剛	ないじゅうがいごう
 nisshin-geppo	日進月歩	にっしんげっぽ
