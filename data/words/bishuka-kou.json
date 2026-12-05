@@ -3,7 +3,9 @@
   "word": "美酒佳肴",
   "reading": "びしゅかこう",
   "meaning": "香りも味わいもすぐれたおいしい酒と、それにふさわしい上等なごちそうのこと。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": null,
   "origin": [
     "「美酒」はすぐれたおいしい酒、「佳肴」はよいごちそう・酒のつまみを意味する。「佳」は美しい・すぐれているの意で、「肴」は肉を表すにくづきに「爻」を組み合わせた字であり、もとは酒席に並べる肉料理やおかず全般を指した。",
@@ -32,8 +34,25 @@
       "note": "度を越した贅沢や豪遊を指す否定的な語。美酒佳肴はうまい酒と料理を素直に讃える語。"
     }
   ],
-  "related": ["sankai-chinmi", "shuchi-nikurin", "soiso-shoku"],
-  "refs": [],
+  "related": [
+    "sankai-chinmi",
+    "shuchi-nikurin",
+    "soiso-shoku"
+  ],
+  "refs": [
+    {
+      "title": "紅樓夢/第001回（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/紅樓夢/第001回"
+    },
+    {
+      "title": "美酒佳肴（四字熟語辞典オンライン）",
+      "url": "https://yoji.jitenon.jp/yojid/1956"
+    },
+    {
+      "title": "美酒（コトバンク / デジタル大辞泉）",
+      "url": "https://kotobank.jp/word/美酒-609973"
+    }
+  ],
   "uncertain": [
     "「美酒」と「佳肴（嘉肴）」を組み合わせた表現であり、清代の『紅楼夢』などに用例はあるものの単一の古典出典に特定されないため、source を null にした。",
     "「美酒嘉肴」と表記されることもある。"

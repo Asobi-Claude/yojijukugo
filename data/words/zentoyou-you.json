@@ -3,7 +3,10 @@
   "word": "前途洋々",
   "reading": "ぜんとようよう",
   "meaning": "これからの人生や将来の見通しが広々と開け、明るい希望に満ちていること。",
-  "themes": ["判断と心構え", "学びと努力"],
+  "themes": [
+    "判断と心構え",
+    "学びと努力"
+  ],
   "source": null,
   "origin": [
     "特定の古典の故事に由来する言葉ではなく、将来を意味する「前途」と、水が果てしなく広がるさまを表す「洋々」という二つの漢語が結びついてできた四字熟語とされる。「前途」は「前」が行く先、「途」が道のりを指し、これからの歩みや将来を意味する語として古くから漢籍や仏教語の中で用いられてきた。",
@@ -31,8 +34,21 @@
       "note": "得意満面で勢いづいているさま。「ようよう」の音が共通するが、漢字も意味も異なる。"
     }
   ],
-  "related": ["junpuu-manpan", "seiunno-kokorozashi", "taiki-bansei"],
-  "refs": [],
+  "related": [
+    "junpuu-manpan",
+    "seiunno-kokorozashi",
+    "taiki-bansei"
+  ],
+  "refs": [
+    {
+      "title": "前途洋洋（コトバンク / デジタル大辞泉・四字熟語を知る辞典）",
+      "url": "https://kotobank.jp/word/前途洋洋-681817"
+    },
+    {
+      "title": "前途洋洋（Wiktionary 日本語版）",
+      "url": "https://ja.wiktionary.org/wiki/前途洋洋"
+    }
+  ],
   "uncertain": [
     "四字熟語としての特定の漢籍出典はなく、漢語の「前途」と「洋々」を組み合わせて定着した語とされるため source を null にした。"
   ],

@@ -3,7 +3,10 @@
   "word": "吟風弄月",
   "reading": "ぎんぷうろうげつ",
   "meaning": "爽やかな風に吹かれながら詩歌を口ずさみ、美しい月を眺めて自然の風雅を心ゆくまで楽しむこと。",
-  "themes": ["学びと努力", "判断と心構え"],
+  "themes": [
+    "学びと努力",
+    "判断と心構え"
+  ],
   "source": {
     "work": "伊洛淵源録",
     "section": null,
@@ -32,10 +35,23 @@
       "note": "自然の美しい風景や、それを愛でる風流な心。吟風弄月はとくに詩を口ずさみ月を愛でる具体的な風雅の営み・心境を描く。"
     }
   ],
-  "related": ["seifuu-meigetsu", "koufuu-seigetsu"],
-  "refs": [],
+  "related": [
+    "seifuu-meigetsu",
+    "koufuu-seigetsu"
+  ],
+  "refs": [
+    {
+      "title": "伊洛淵源録 (四庫全書本)/卷01（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/伊洛淵源録_(四庫全書本)/卷01"
+    },
+    {
+      "title": "宋史/卷427（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷427"
+    }
+  ],
   "uncertain": [
-    "出典には『伊洛淵源録』や『宋史』程顥伝などが挙げられるが、該当箇所の一次テキスト照合が未完了のため section・original・yomikudashi を null にした。"
+    "出典には『伊洛淵源録』や『宋史』程顥伝などが挙げられるが、該当箇所の一次テキスト照合が未完了のため section・original・yomikudashi を null にした。",
+    "中国語版Wikisource『伊洛淵源録』巻1および『宋史』巻427（周敦頤伝）で程顥の言葉「自再見周茂叔後，吟風弄月以歸，有吾與點也之意」の原文を確認済み（source欄の補完は要レビュー）。"
   ],
   "status": "draft"
 }
