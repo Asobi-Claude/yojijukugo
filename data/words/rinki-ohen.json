@@ -3,7 +3,10 @@
   "word": "臨機応変",
   "reading": "りんきおうへん",
   "meaning": "その場その時の状況の変化に合わせて、もっとも適切な行動や判断を柔軟にとること。",
-  "themes": ["判断と心構え", "戦いと勝負"],
+  "themes": [
+    "判断と心構え",
+    "戦いと勝負"
+  ],
   "source": {
     "work": "南史",
     "section": "梁宗室伝",
@@ -33,7 +36,10 @@
       "note": "人の能力に合った役職や場所に配置すること。臨機応変は状況の変化に応じた対処の柔軟さを指す。"
     }
   ],
-  "related": ["shushu-taito", "furin-kazan"],
+  "related": [
+    "shushu-taito",
+    "furin-kazan"
+  ],
   "refs": [
     {
       "title": "臨機応変（Wikipedia 日本語版）",
@@ -47,5 +53,5 @@
   "uncertain": [
     "『南史』巻五十一の原文は「臨機制変」であり、「臨機応変」の形が定着したのは後世（宋代の『朱子語類』など）とされる。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

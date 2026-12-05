@@ -3,7 +3,9 @@
   "word": "美人薄命",
   "reading": "びじんはくめい",
   "meaning": "容姿の美しい女性は、とかく不運に見舞われたり若くして命を落としたりしやすいということ。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "薄命佳人",
     "section": null,
@@ -36,11 +38,20 @@
       "note": "君主が心を奪われて国や城を傾けるほどの絶世の美女のこと。運命の薄さを嘆く美人薄命とは視点が異なる。"
     }
   ],
-  "related": ["saishoku-kenbi", "keisei-keikoku", "saishi-kajin"],
-  "refs": [],
+  "related": [
+    "saishoku-kenbi",
+    "keisei-keikoku",
+    "saishi-kajin"
+  ],
+  "refs": [
+    {
+      "title": "美人薄命（コトバンク）",
+      "url": "https://kotobank.jp/word/%E7%BE%8E%E4%BA%BA%E8%96%84%E5%91%BD"
+    }
+  ],
   "uncertain": [
     "作者は北宋の蘇軾。詩題および原文は「佳人」「命薄」であり、「美人薄命」は後世に定着した表現である。",
     "「薄命」は本来「不運・数奇な運命」の意味が中心であり、必ずしも「短命」のみを指すわけではないとされる。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

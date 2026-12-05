@@ -3,7 +3,10 @@
   "word": "泰山北斗",
   "reading": "たいざんほくと",
   "meaning": "学問や芸術などの分野で最も高い業績を上げ、多くの人から仰ぎ見られる第一人者や権威のこと。",
-  "themes": ["学びと努力", "人間関係"],
+  "themes": [
+    "学びと努力",
+    "人間関係"
+  ],
   "source": {
     "work": "新唐書",
     "section": "韓愈伝賛",
@@ -36,8 +39,17 @@
       "note": "広く書物を読み、記憶力がきわめて優れていること。周囲からの敬意よりも本人の知識量や記憶力に焦点がある。"
     }
   ],
-  "related": ["hakuran-kyoki", "kokushi-musou", "taiki-bansei"],
-  "refs": [],
+  "related": [
+    "hakuran-kyoki",
+    "kokushi-musou",
+    "taiki-bansei"
+  ],
+  "refs": [
+    {
+      "title": "泰山北斗（コトバンク）",
+      "url": "https://kotobank.jp/word/%E6%B3%B0%E5%B1%B1%E5%8C%97%E6%96%97"
+    }
+  ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

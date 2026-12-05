@@ -3,7 +3,9 @@
   "word": "換骨奪胎",
   "reading": "かんこつだったい",
   "meaning": "先人のすぐれた詩歌や文章の発想・形式を取り入れながら、独自の工夫や表現を加えて新しい作品として生まれ変わらせること。",
-  "themes": ["学びと努力"],
+  "themes": [
+    "学びと努力"
+  ],
   "source": {
     "work": "冷斎夜話",
     "section": "巻一",
@@ -32,10 +34,17 @@
       "note": "昔のことを学び直して新しい理解を得ること。換骨奪胎はとくに先行作品や企画の骨組みを借りて新しい作品に作り替える創作・応用技法を指す。"
     }
   ],
-  "related": ["onko-chishin"],
-  "refs": [],
+  "related": [
+    "onko-chishin"
+  ],
+  "refs": [
+    {
+      "title": "換骨奪胎（コトバンク）",
+      "url": "https://kotobank.jp/word/%E6%8F%9B%E9%AA%A8%E5%A5%AA%E8%83%8E"
+    }
+  ],
   "uncertain": [
     "『冷斎夜話』巻一の該当原文は一次テキストでの直接照合が未完了のため original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

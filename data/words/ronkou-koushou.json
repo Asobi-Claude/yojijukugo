@@ -3,7 +3,10 @@
   "word": "論功行賞",
   "reading": "ろんこうこうしょう",
   "meaning": "それぞれの手柄や功績の大小を調べ評価し、その働きに見合った褒美や地位を与えること。",
-  "themes": ["戦いと勝負", "判断と心構え"],
+  "themes": [
+    "戦いと勝負",
+    "判断と心構え"
+  ],
   "source": {
     "work": "三国志",
     "section": "魏書・明帝紀",
@@ -36,10 +39,19 @@
       "note": "その人の能力や適性にふさわしい地位・役割を与えること。過去の手柄への報奨である「論功行賞」とは対比されやすい。"
     }
   ],
-  "related": ["shinshou-hitsubatsu", "tekizai-tekisho", "komei-seidai"],
-  "refs": [],
+  "related": [
+    "shinshou-hitsubatsu",
+    "tekizai-tekisho",
+    "komei-seidai"
+  ],
+  "refs": [
+    {
+      "title": "論功行賞（コトバンク）",
+      "url": "https://kotobank.jp/word/%E8%AB%96%E5%8A%9F%E8%A1%8C%E8%B3%9E"
+    }
+  ],
   "uncertain": [
     "四字熟語の形での典拠として『三国志』魏書・明帝紀を挙げたが、構成要素の源流として『史記』蕭相国世家（「論功行封」）や『礼記』月令（「行賞」）を挙げる解説もある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

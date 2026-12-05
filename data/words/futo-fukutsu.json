@@ -3,7 +3,10 @@
   "word": "不撓不屈",
   "reading": "ふとうふくつ",
   "meaning": "どれほど強い圧力や困難にさらされても、決して心が折れず、ひるまずに立ち向かい続けること。",
-  "themes": ["判断と心構え", "戦いと勝負"],
+  "themes": [
+    "判断と心構え",
+    "戦いと勝負"
+  ],
   "source": {
     "work": "漢書",
     "section": "叙伝下",
@@ -32,10 +35,20 @@
       "note": "苦しみをじっと耐え抜き、心を動かさないこと。不撓不屈のほうが、圧力に屈せず押し返していく強さのニュアンスがある。"
     }
   ],
-  "related": ["kennin-fubatsu", "kannan-shinku", "taizen-jijaku", "guko-izan"],
-  "refs": [],
+  "related": [
+    "kennin-fubatsu",
+    "kannan-shinku",
+    "taizen-jijaku",
+    "guko-izan"
+  ],
+  "refs": [
+    {
+      "title": "不撓不屈（コトバンク）",
+      "url": "https://kotobank.jp/word/%E4%B8%8D%E6%92%93%E4%B8%8D%E5%B1%88"
+    }
+  ],
   "uncertain": [
     "『漢書』叙伝下の原文表記は「不橈不詘」であり、現在一般的な「不撓不屈」の表記へいつ統一されたかは確認できていない。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

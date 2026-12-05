@@ -3,7 +3,9 @@
   "word": "秋霜烈日",
   "reading": "しゅうそうれつじつ",
   "meaning": "秋の冷たい霜と夏の激しい日差しのように、刑罰や権威、節操などがきわめて厳しくおごそかであること。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": null,
   "origin": [
     "「秋霜」は草木を容赦なく枯らす秋の冷たい霜、「烈日」は激しく照りつける夏の太陽を指す。いずれも人の力では抗えない自然の厳しさを表す言葉であり、これを並べることで、法や刑罰の厳正さ、あるいは妥協を許さない気高い節操をたとえた。",
@@ -31,11 +33,20 @@
       "note": "心が清らかで私欲や不正がないこと。秋霜烈日は私欲のなさよりも、犯しがたい厳格さや威厳に焦点がある。"
     }
   ],
-  "related": ["shinshou-hitsubatsu", "seiren-keppaku", "komei-seidai"],
-  "refs": [],
+  "related": [
+    "shinshou-hitsubatsu",
+    "seiren-keppaku",
+    "komei-seidai"
+  ],
+  "refs": [
+    {
+      "title": "秋霜烈日（Wikipedia 日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/秋霜烈日"
+    }
+  ],
   "uncertain": [
     "「秋霜烈日」の語形そのままを収める単一の漢籍出典は確認できないため、source を null にした。",
     "類似表現として『新唐書』段秀実・顔真卿伝賛に「如嚴霜烈日」、南宋の辛棄疾の詞『永遇楽』に「烈日秋霜」が見える。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

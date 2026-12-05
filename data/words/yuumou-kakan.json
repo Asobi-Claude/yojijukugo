@@ -3,7 +3,10 @@
   "word": "勇猛果敢",
   "reading": "ゆうもうかかん",
   "meaning": "勇ましく勢いがあり、危険や困難を恐れずに思い切って決断し行動するさま。",
-  "themes": ["戦いと勝負", "判断と心構え"],
+  "themes": [
+    "戦いと勝負",
+    "判断と心構え"
+  ],
   "source": {
     "work": "漢書",
     "section": "翟方進伝",
@@ -32,10 +35,18 @@
       "note": "周囲を顧みず一つの目的に向かってがむしゃらに突き進むこと。無謀さの含みがある点で、勇猛果敢より批判的に使われやすい。"
     }
   ],
-  "related": ["hyakusen-renma", "kogunfun-tou"],
-  "refs": [],
+  "related": [
+    "hyakusen-renma",
+    "kogunfun-tou"
+  ],
+  "refs": [
+    {
+      "title": "勇猛果敢（ウィクショナリー日本語版）",
+      "url": "https://ja.wiktionary.org/wiki/勇猛果敢"
+    }
+  ],
   "uncertain": [
     "出典は『漢書』翟方進伝とされるが、該当箇所の一次テキスト照合が未完了のため original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

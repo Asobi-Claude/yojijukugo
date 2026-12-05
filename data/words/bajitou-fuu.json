@@ -3,7 +3,10 @@
   "word": "馬耳東風",
   "reading": "ばじとうふう",
   "meaning": "人の意見や忠告、批評などをまったく気に留めず、聞き流して少しも心に響かないことのたとえ。",
-  "themes": ["人間関係", "判断と心構え"],
+  "themes": [
+    "人間関係",
+    "判断と心構え"
+  ],
   "source": {
     "work": "答王十二寒夜独酌有懐",
     "section": null,
@@ -44,5 +47,5 @@
     }
   ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

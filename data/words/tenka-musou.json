@@ -3,7 +3,9 @@
   "word": "天下無双",
   "reading": "てんかむそう",
   "meaning": "この世に並ぶ者がいないほど、抜きん出て優れていること。また、そのような人物や名品。",
-  "themes": ["戦いと勝負"],
+  "themes": [
+    "戦いと勝負"
+  ],
   "source": {
     "work": "史記",
     "section": "李将軍列伝",
@@ -37,11 +39,20 @@
       "note": "この世にただ一つだけで、ほかに同じものがないこと。強さや優劣よりも、かけがえのなさ・独自性に重点がある。"
     }
   ],
-  "related": ["kokushi-musou", "yuii-tsumuni", "ikkitou-sen"],
-  "refs": [],
+  "related": [
+    "kokushi-musou",
+    "yuii-tsumuni",
+    "ikkitou-sen"
+  ],
+  "refs": [
+    {
+      "title": "天下無双（コトバンク）",
+      "url": "https://kotobank.jp/word/%E5%A4%A9%E4%B8%8B%E7%84%A1%E5%8F%8C"
+    }
+  ],
   "uncertain": [
     "『史記』では李将軍列伝のほか孟嘗君列伝にも「天下無双」の用例があり、出典として複数箇所が挙げられる。",
     "原文の句読点および「恐亡之」の訓読（「之を亡はんことを恐る」等）には諸本・文献により細部の異同がある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

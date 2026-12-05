@@ -3,7 +3,10 @@
   "word": "呉越同舟",
   "reading": "ごえつどうしゅう",
   "meaning": "仲の悪い者や敵同士が同じ場所に居合わせること。本来は、敵対する者でも共通の危機に直面すれば協力し合うことのたとえ。",
-  "themes": ["人間関係", "戦いと勝負"],
+  "themes": [
+    "人間関係",
+    "戦いと勝負"
+  ],
   "source": {
     "work": "孫子",
     "section": "九地篇",
@@ -32,7 +35,10 @@
       "note": "同じ立場や行動を共にしながら、心の中では別々の思惑を抱いていること。呉越同舟はもともとの対立関係に焦点がある。"
     }
   ],
-  "related": ["gashin-shotan", "furin-kazan"],
+  "related": [
+    "gashin-shotan",
+    "furin-kazan"
+  ],
   "refs": [
     {
       "title": "呉越同舟（Wikipedia 日本語版）",
@@ -44,5 +50,5 @@
     }
   ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

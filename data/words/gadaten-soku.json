@@ -3,7 +3,10 @@
   "word": "画蛇添足",
   "reading": "がだてんそく",
   "meaning": "余計なものを付け足したために、かえって本来の良さを損ねたり物事を台無しにしたりすること。",
-  "themes": ["判断と心構え", "戦いと勝負"],
+  "themes": [
+    "判断と心構え",
+    "戦いと勝負"
+  ],
   "source": {
     "work": "戦国策",
     "section": "斉策",
@@ -44,5 +47,5 @@
   "uncertain": [
     "『戦国策』斉策の該当原文は一次テキストでの直接照合が未完了のため original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

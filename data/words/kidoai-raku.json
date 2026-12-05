@@ -3,7 +3,10 @@
   "word": "喜怒哀楽",
   "reading": "きどあいらく",
   "meaning": "喜び・怒り・悲しみ・楽しみという、人間が抱くさまざまな感情の総称。",
-  "themes": ["人間関係", "判断と心構え"],
+  "themes": [
+    "人間関係",
+    "判断と心構え"
+  ],
   "source": {
     "work": "礼記",
     "section": "中庸",
@@ -32,7 +35,9 @@
       "note": "儒教や漢方で挙げる人間の七つの感情（喜・怒・哀・懼・愛・悪・欲など）。喜怒哀楽はそのうち代表的な四つをまとめた語。"
     }
   ],
-  "related": ["meikyou-shisui"],
+  "related": [
+    "meikyou-shisui"
+  ],
   "refs": [
     {
       "title": "喜怒哀楽（Wikipedia 日本語版）",
@@ -44,5 +49,5 @@
     }
   ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,10 @@
   "word": "清風明月",
   "reading": "せいふうめいげつ",
   "meaning": "清らかで爽やかな風と、澄み渡った明るい月。転じて、俗世の欲を離れた風雅で澄み切った境地のこと。",
-  "themes": ["学びと努力", "判断と心構え"],
+  "themes": [
+    "学びと努力",
+    "判断と心構え"
+  ],
   "source": {
     "work": "前赤壁賦",
     "section": null,
@@ -32,11 +35,20 @@
       "note": "雨上がりの爽やかな風と澄んだ月。心に曇りのない高潔な人柄や、よく治まった平和な世の中のたとえ。"
     }
   ],
-  "related": ["koufuu-seigetsu", "ginpuu-rougetsu", "fuukou-meibi"],
-  "refs": [],
+  "related": [
+    "koufuu-seigetsu",
+    "ginpuu-rougetsu",
+    "fuukou-meibi"
+  ],
+  "refs": [
+    {
+      "title": "清風明月（コトバンク）",
+      "url": "https://kotobank.jp/word/%E6%B8%85%E9%A2%A8%E6%98%8E%E6%9C%88"
+    }
+  ],
   "uncertain": [
     "出典には蘇軾『前赤壁賦』を挙げる説と、『南史』謝脁伝などを挙げる説がある。",
     "『前赤壁賦』の該当原文は一次テキストでの直接照合が未完了のため original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

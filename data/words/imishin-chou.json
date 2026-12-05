@@ -3,7 +3,10 @@
   "word": "意味深長",
   "reading": "いみしんちょう",
   "meaning": "言葉や表現の奥に、表面からはすぐに見抜けない深い意味や含蓄が込められているさま。",
-  "themes": ["学びと努力", "人間関係"],
+  "themes": [
+    "学びと努力",
+    "人間関係"
+  ],
   "source": {
     "work": "論語集注",
     "section": "論語序説",
@@ -33,10 +36,19 @@
       "note": "書物の表面の文字だけでなく、紙の裏側に隠された真意まで読み抜く鋭い読解力のこと。言葉の側の深さをいう「意味深長」に対し、読み手の洞察力を指す。"
     }
   ],
-  "related": ["onko-chishin", "gankou-shihai", "chinshi-mokko"],
-  "refs": [],
+  "related": [
+    "onko-chishin",
+    "gankou-shihai",
+    "chinshi-mokko"
+  ],
+  "refs": [
+    {
+      "title": "意味深長（コトバンク）",
+      "url": "https://kotobank.jp/word/%E6%84%8F%E5%91%B3%E6%B7%B1%E9%95%B7"
+    }
+  ],
   "uncertain": [
     "程頤（伊川）の言葉であり、出典を朱熹編『論語集注』「論語序説」とする表記と、『二程遺書』巻十九や『二程全書』を挙げる解説がある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

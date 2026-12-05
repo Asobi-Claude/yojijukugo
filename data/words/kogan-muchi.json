@@ -3,7 +3,9 @@
   "word": "厚顔無恥",
   "reading": "こうがんむち",
   "meaning": "面の皮が厚く、恥ずかしいという気持ちをまったく持たない図々しいさま。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "詩経",
     "section": "小雅・巧言",
@@ -36,10 +38,18 @@
       "note": "周囲に人がいないかのように好き勝手な振る舞いをすること。厚顔無恥ほど「恥知らず」という道徳的欠如に特化していない。"
     }
   ],
-  "related": ["gogan-fuson", "bojaku-bujin"],
-  "refs": [],
+  "related": [
+    "gogan-fuson",
+    "bojaku-bujin"
+  ],
+  "refs": [
+    {
+      "title": "厚顔無恥（コトバンク）",
+      "url": "https://kotobank.jp/word/%E5%8E%9A%E9%A1%94%E7%84%A1%E6%81%A5"
+    }
+  ],
   "uncertain": [
     "『詩経』小雅・巧言篇や『書経』五子之歌に見えるのは「顔之厚矣」「顔厚」であり、「厚顔無恥」の四字熟語そのものの初出文献は確認できていない。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

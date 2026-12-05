@@ -3,7 +3,10 @@
   "word": "陰徳陽報",
   "reading": "いんとくようほう",
   "meaning": "人知れず善い行いを積んでおけば、やがて目に見える確かな良い報いが返ってくること。",
-  "themes": ["判断と心構え", "人間関係"],
+  "themes": [
+    "判断と心構え",
+    "人間関係"
+  ],
   "source": {
     "work": "淮南子",
     "section": "人間訓",
@@ -33,7 +36,9 @@
       "note": "善い行いにも悪い行いにも、それぞれに応じた報いがあるという仏教語。陰徳陽報は善行と良い報いに限定される。"
     }
   ],
-  "related": ["onko-tokujitsu"],
+  "related": [
+    "onko-tokujitsu"
+  ],
   "refs": [
     {
       "title": "淮南子/人間訓（維基文庫）",
@@ -41,5 +46,5 @@
     }
   ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

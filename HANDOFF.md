@@ -79,7 +79,7 @@ node scripts/validate.mjs --status
 ## プロジェクトの現状（Claude Code から）
 
 - アプリ本体（ホーム、詳細、さがす、記録と復習、オフライン対応）は実装済み。`feat/app` ブランチ。
-- 確認済み（`reviewed`）の語は見本の1語のみ。収集が進むと、`draft` の語を Claude が確認して `reviewed` にする。
+- 2026-12-05 時点: 400語すべて収集済み。利用者の承認を受け、参照資料のある359語＋見本1語を `reviewed` に変更（計360語）。参照資料が取れなかった41語は `draft` のまま。`node scripts/build.mjs --preview` で下書きも含めた確認用ビルド（`dist-preview/`、公開には使わない）。
 - 次のタスク: (1) Antigravity で、6つの割り当て表の合計400語を `draft` で収集（表ごとに別セッションで並行。表1〜3は先行分、表4〜6は追加の300語）、(2) Claude が参照資料と照らして確認・修正、(3) 利用者が読んで承認、(4) GitHub に push して Pages で公開。
 - 開発コマンド: `node --test tests/`（テスト）、`node scripts/validate.mjs --status`（データ検証）、`node scripts/build.mjs`（`dist/` を生成）、`node scripts/serve.mjs`（`http://localhost:8080`）。
 

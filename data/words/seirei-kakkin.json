@@ -3,7 +3,10 @@
   "word": "精励恪勤",
   "reading": "せいれいかっきん",
   "meaning": "力を尽くし、つつしみ深くまじめに仕事や学業に励むこと。",
-  "themes": ["学びと努力", "判断と心構え"],
+  "themes": [
+    "学びと努力",
+    "判断と心構え"
+  ],
   "source": null,
   "origin": [
     "前半の「精励」は、精神を集中して精一杯努め励むことを意味する。後半の「恪勤」の「恪」は心を引き締めてつつしむこと、「勤」は怠らず職務を果たすことであり、合わせてまじめに誠実な姿勢で務め上げることを表す。",
@@ -33,11 +36,20 @@
       "note": "つつしみ深くまじめな人柄を指す語。精励恪勤は仕事や学業に励む行動・姿勢に焦点がある。"
     }
   ],
-  "related": ["kokkuben-rei", "kingen-jicchoku", "isshouken-mei"],
-  "refs": [],
+  "related": [
+    "kokkuben-rei",
+    "kingen-jicchoku",
+    "isshouken-mei"
+  ],
+  "refs": [
+    {
+      "title": "精励恪勤（コトバンク）",
+      "url": "https://kotobank.jp/word/%E7%B2%BE%E5%8A%B1%E6%81%AA%E5%8B%A4"
+    }
+  ],
   "uncertain": [
     "特定の漢籍に出典はなく、「精励」と「恪勤」という類義の二字熟語を重ねた表現であるため、source を null にした。",
     "「恪勤精励」の語順で用いられる場合もある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

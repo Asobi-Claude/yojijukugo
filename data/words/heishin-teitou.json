@@ -3,7 +3,9 @@
   "word": "平身低頭",
   "reading": "へいしんていとう",
   "meaning": "体を低くかがめて頭を深々と下げ、心から恐縮したり謝罪したりするさま。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": null,
   "origin": [
     "「平身」は体を地面に平らに伏せるほど低くかがめること、「低頭」は頭を低く垂れることを意味する。全身を低くし、さらに頭を下げるという二つの動作を並べることで、これ以上ないほどへりくだった礼の姿勢や、ひたすら謝り入る姿を視覚的に描き出している。",
@@ -32,10 +34,18 @@
       "note": "細心の注意を払って慎み深く行動するさま、転じて気が小さくびくびくしているさま。動作よりも内面の慎重さ・臆病さを指す。"
     }
   ],
-  "related": ["sanpai-kyuuhai", "shoushin-yokuyoku"],
-  "refs": [],
+  "related": [
+    "sanpai-kyuuhai",
+    "shoushin-yokuyoku"
+  ],
+  "refs": [
+    {
+      "title": "平身低頭（コトバンク）",
+      "url": "https://kotobank.jp/word/%E5%B9%B3%E8%BA%AB%E4%BD%8E%E9%A0%AD"
+    }
+  ],
   "uncertain": [
     "特定の漢籍に出典が確認できず、日本で定着した熟語結合とされるため source を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

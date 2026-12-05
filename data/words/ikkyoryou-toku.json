@@ -3,7 +3,9 @@
   "word": "一挙両得",
   "reading": "いっきょりょうとく",
   "meaning": "一つの行動や工夫によって、同時に二つの大きな利益を得ること。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": {
     "work": "晋書",
     "section": "束皙伝",
@@ -27,12 +29,24 @@
     ]
   },
   "confusables": [
-    { "word": "一石二鳥", "note": "意味はほぼ同じだが、英語の慣用句を訳して明治以降に広まった語。一挙両得のほうがやや改まった漢語的な響きを持つ。" }
+    {
+      "word": "一石二鳥",
+      "note": "意味はほぼ同じだが、英語の慣用句を訳して明治以降に広まった語。一挙両得のほうがやや改まった漢語的な響きを持つ。"
+    }
   ],
-  "related": ["isseki-nicho", "icchoui-ttan", "sente-hissho"],
-  "refs": [],
+  "related": [
+    "isseki-nicho",
+    "icchoui-ttan",
+    "sente-hissho"
+  ],
+  "refs": [
+    {
+      "title": "一挙両得（Wikipedia 日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/一挙両得"
+    }
+  ],
   "uncertain": [
     "四字の初出は『晋書』束皙伝とされるが、思想的・語句的な源流として『戦国策』秦策一や『東観漢紀』耿弇伝を挙げる説もある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

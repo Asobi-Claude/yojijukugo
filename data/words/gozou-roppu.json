@@ -3,7 +3,9 @@
   "word": "五臓六腑",
   "reading": "ごぞうろっぷ",
   "meaning": "人間の内臓全体のこと。転じて、体全体や心の中を指す。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": {
     "work": "黄帝内経",
     "section": null,
@@ -32,11 +34,18 @@
       "note": "人間の感覚器官である六根の迷いを払い清める仏教語。内臓全体を指す五臓六腑とは系統が異なる。"
     }
   ],
-  "related": ["rokkonshou-jou"],
-  "refs": [],
+  "related": [
+    "rokkonshou-jou"
+  ],
+  "refs": [
+    {
+      "title": "五臓六腑（コトバンク）",
+      "url": "https://kotobank.jp/word/%E4%BA%94%E8%87%93%E5%85%AD%E8%85%91"
+    }
+  ],
   "uncertain": [
     "東洋医学の総称として『黄帝内経』（素問・霊枢）の複数篇に「五藏六府」が見えるほか、『漢書』芸文志の医方書目を典拠に挙げる辞典もあり、単一の篇名・原文に特定できないため section・original・yomikudashi を null にした。",
     "六腑に含まれる「三焦」は現代解剖学の単一臓器に対応せず、解釈には幅がある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

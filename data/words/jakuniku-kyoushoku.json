@@ -3,7 +3,10 @@
   "word": "弱肉強食",
   "reading": "じゃくにくきょうしょく",
   "meaning": "弱い者が強い者の犠牲となり、力のある者だけが生き残る厳しい生存競争のこと。",
-  "themes": ["戦いと勝負", "判断と心構え"],
+  "themes": [
+    "戦いと勝負",
+    "判断と心構え"
+  ],
   "source": {
     "work": "昌黎先生集",
     "section": "韓愈「送浮屠文暢師序」",
@@ -36,8 +39,17 @@
       "note": "優れた者が勝ち、劣った者が敗れること。弱肉強食よりも能力や質の優劣に焦点を当てる。"
     }
   ],
-  "related": ["gunyu-kakkyo", "shuuka-futeki", "eiko-seisui"],
-  "refs": [],
+  "related": [
+    "gunyu-kakkyo",
+    "shuuka-futeki",
+    "eiko-seisui"
+  ],
+  "refs": [
+    {
+      "title": "弱肉強食（コトバンク）",
+      "url": "https://kotobank.jp/word/%E5%BC%B1%E8%82%89%E5%BC%B7%E9%A3%9F"
+    }
+  ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,10 @@
   "word": "不倶戴天",
   "reading": "ふぐたいてん",
   "meaning": "同じ空の下にともに生きてはいられないほど、深く激しく恨み憎んでいること。",
-  "themes": ["人間関係", "戦いと勝負"],
+  "themes": [
+    "人間関係",
+    "戦いと勝負"
+  ],
   "source": {
     "work": "礼記",
     "section": "曲礼上",
@@ -33,10 +36,18 @@
       "note": "相性が悪く顔を合わせれば言い争うような不仲を指す慣用句。不倶戴天のような生死を懸けた激しい恨みの意味はない。"
     }
   ],
-  "related": ["sesshi-yakuwan", "goetsu-doshu"],
-  "refs": [],
+  "related": [
+    "sesshi-yakuwan",
+    "goetsu-doshu"
+  ],
+  "refs": [
+    {
+      "title": "不倶戴天（コトバンク）",
+      "url": "https://kotobank.jp/word/%E4%B8%8D%E5%80%B6%E6%88%B4%E5%A4%A9"
+    }
+  ],
   "uncertain": [
     "『礼記』曲礼上の原文は「弗與共戴天」であり、「不倶戴天」の四字表記として定着した時期は確認できていない。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,10 @@
   "word": "意志薄弱",
   "reading": "いしはくじゃく",
   "meaning": "決めたことを貫く心の力が弱く、誘惑に負けやすかったりすぐにあきらめたりしやすいこと。",
-  "themes": ["学びと努力", "判断と心構え"],
+  "themes": [
+    "学びと努力",
+    "判断と心構え"
+  ],
   "source": null,
   "origin": [
     "古代中国の故事に由来する語ではなく、近代以降の日本で心理学や哲学、教育の文脈を通じて広まった四字熟語である。「意志」は目的を定めてそれをやり遂げようとする心の働き、「薄弱」は厚みも強さもなくもろいさまを意味する。",
@@ -27,10 +30,18 @@
       "note": "迷ってばかりでなかなか決断できないこと。意志薄弱は一度決めたことを貫き通す力の弱さに焦点がある。"
     }
   ],
-  "related": ["shoshikan-tetsu", "keichou-fuhaku"],
-  "refs": [],
+  "related": [
+    "shoshikan-tetsu",
+    "keichou-fuhaku"
+  ],
+  "refs": [
+    {
+      "title": "意志薄弱（コトバンク）",
+      "url": "https://kotobank.jp/word/%E6%84%8F%E5%BF%97%E8%96%84%E5%BC%B1"
+    }
+  ],
   "uncertain": [
     "漢籍を出典とせず、近代以降の日本で定着した語であるため source は null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

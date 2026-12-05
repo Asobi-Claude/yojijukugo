@@ -3,7 +3,9 @@
   "word": "衆寡不敵",
   "reading": "しゅうかふてき",
   "meaning": "少数の側が多数の側にとても太刀打ちできないこと。多勢に無勢であること。",
-  "themes": ["戦いと勝負"],
+  "themes": [
+    "戦いと勝負"
+  ],
   "source": {
     "work": "孟子",
     "section": "梁恵王上",
@@ -32,7 +34,10 @@
       "note": "大勢に対して少人数では勝ち目がないことわざ。衆寡不敵の和語的な言い換えにあたる。"
     }
   ],
-  "related": ["kogunfun-tou", "akusen-kutou"],
+  "related": [
+    "kogunfun-tou",
+    "akusen-kutou"
+  ],
   "refs": [
     {
       "title": "孟子/梁惠王上（維基文庫）",
@@ -42,5 +47,5 @@
   "uncertain": [
     "「衆寡不敵」の四字そのままの用例は『三国志』魏書・張範伝などにも見えるが、本文では一次照合できた『孟子』梁恵王上を主出典とした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

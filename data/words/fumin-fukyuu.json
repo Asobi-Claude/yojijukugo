@@ -3,7 +3,10 @@
   "word": "不眠不休",
   "reading": "ふみんふきゅう",
   "meaning": "眠ることも休むこともせず、休止なしに作業や努力を続け通すこと。",
-  "themes": ["学びと努力", "戦いと勝負"],
+  "themes": [
+    "学びと努力",
+    "戦いと勝負"
+  ],
   "source": null,
   "origin": [
     "漢文には「不〜不〜」と否定の語を二つ重ねて、徹底した状態や強い決意を表す対句の型がある。「不眠不休」はこの型にならい、眠らないことを意味する「不眠」と、休まないことを意味する「不休」を並べた言葉である。",
@@ -30,10 +33,19 @@
       "note": "心身を苦しめて仕事や学問に励むこと。継続的な努力全般を指し、短期の徹夜作業に限らない。"
     }
   ],
-  "related": ["kokkuben-rei", "funkotsu-saishin", "isshin-furan"],
-  "refs": [],
+  "related": [
+    "kokkuben-rei",
+    "funkotsu-saishin",
+    "isshin-furan"
+  ],
+  "refs": [
+    {
+      "title": "不眠不休（ウィクショナリー日本語版）",
+      "url": "https://ja.wiktionary.org/wiki/不眠不休"
+    }
+  ],
   "uncertain": [
     "特定の漢籍に出典が確認できず、日本で成立した和製漢語とされるため source を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

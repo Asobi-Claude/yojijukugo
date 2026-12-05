@@ -3,7 +3,10 @@
   "word": "国士無双",
   "reading": "こくしむそう",
   "meaning": "その国じゅうを見渡しても並ぶ者がいないほど、ずば抜けてすぐれた人物のこと。",
-  "themes": ["戦いと勝負", "人間関係"],
+  "themes": [
+    "戦いと勝負",
+    "人間関係"
+  ],
   "source": {
     "work": "史記",
     "section": "淮陰侯列伝",
@@ -33,7 +36,11 @@
       "note": "前にも後にも例がないほど珍しいこと。国士無双はとくに「国の中で並ぶ者のない傑出した人物」を指す。"
     }
   ],
-  "related": ["kuuzen-zetsugo", "shimen-soka", "ryoukin-takuboku"],
+  "related": [
+    "kuuzen-zetsugo",
+    "shimen-soka",
+    "ryoukin-takuboku"
+  ],
   "refs": [
     {
       "title": "国士無双（Wikipedia 日本語版）",
@@ -45,5 +52,5 @@
     }
   ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

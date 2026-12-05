@@ -3,7 +3,10 @@
   "word": "不偏不党",
   "reading": "ふへんふとう",
   "meaning": "特定の立場や勢力にかたよらず、どの側にも味方しないで公平中立を保つこと。",
-  "themes": ["判断と心構え", "人間関係"],
+  "themes": [
+    "判断と心構え",
+    "人間関係"
+  ],
   "source": {
     "work": "書経",
     "section": "洪範",
@@ -36,10 +39,18 @@
       "note": "よいことはよい、悪いことは悪いと公平に判断する態度。不偏不党と並んで報道や政治の理念として語られる。"
     }
   ],
-  "related": ["komei-seidai", "seiren-keppaku"],
-  "refs": [],
+  "related": [
+    "komei-seidai",
+    "seiren-keppaku"
+  ],
+  "refs": [
+    {
+      "title": "不偏不党（コトバンク）",
+      "url": "https://kotobank.jp/word/%E4%B8%8D%E5%81%8F%E4%B8%8D%E5%85%9A"
+    }
+  ],
   "uncertain": [
     "『書経』は『尚書』とも呼ばれ、原文では「無偏無黨」と「無」が用いられている。「不偏不党」は後世の言い換えである。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

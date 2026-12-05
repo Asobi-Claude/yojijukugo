@@ -3,7 +3,9 @@
   "word": "明眸皓歯",
   "reading": "めいぼうこうし",
   "meaning": "澄んで美しい瞳と白く整った歯。転じて、気品のある美人のたとえ。",
-  "themes": ["学びと努力"],
+  "themes": [
+    "学びと努力"
+  ],
   "source": {
     "work": "哀江頭",
     "section": null,
@@ -32,7 +34,9 @@
       "note": "すぐれた才能と美しい容姿の両方を備えていること。明眸皓歯はもっぱら清らかで美しい容貌そのものをたたえる語。"
     }
   ],
-  "related": ["hiyoku-renri"],
+  "related": [
+    "hiyoku-renri"
+  ],
   "refs": [
     {
       "title": "哀江頭（維基文庫）",
@@ -40,5 +44,5 @@
     }
   ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,10 @@
   "word": "旗幟鮮明",
   "reading": "きしせんめい",
   "meaning": "自分の立場や主義・主張を曖昧にせず、誰の目にもはっきりと示すこと。",
-  "themes": ["判断と心構え", "戦いと勝負"],
+  "themes": [
+    "判断と心構え",
+    "戦いと勝負"
+  ],
   "source": null,
   "origin": [
     "戦場で自軍の所属を示す「旗幟（きし）」と、くっきりあざやかなさまを表す「鮮明」を組み合わせた四字熟語である。「旗」は将軍や軍団のしるしとなる大旗、「幟」は細長いぼり旗を指す。",
@@ -28,10 +31,19 @@
       "note": "誰に対してもいい顔をして立場をはっきりさせないこと。旗幟鮮明とは対照的な態度を指す。"
     }
   ],
-  "related": ["happou-bijin", "taigimei-bun", "ichimoku-ryouzen"],
-  "refs": [],
+  "related": [
+    "happou-bijin",
+    "taigimei-bun",
+    "ichimoku-ryouzen"
+  ],
+  "refs": [
+    {
+      "title": "旗幟鮮明（コトバンク）",
+      "url": "https://kotobank.jp/word/%E6%97%97%E5%B9%9F%E9%AE%AE%E6%98%8E"
+    }
+  ],
   "uncertain": [
     "特定の漢籍の一節を直接の出典とする語ではなく、史書の「旗幟」表現を背景に定着した四字熟語のため source は null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,10 @@
   "word": "一視同仁",
   "reading": "いっしどうじん",
   "meaning": "身分や立場、親疎の隔てなく、すべての人を平等に見て等しく思いやり慈しむこと。",
-  "themes": ["人間関係", "判断と心構え"],
+  "themes": [
+    "人間関係",
+    "判断と心構え"
+  ],
   "source": {
     "work": "原人",
     "section": null,
@@ -32,7 +35,10 @@
       "note": "私心を挟まず偏りなく公正であること。一視同仁は公正さに加えて「すべての人を等しく慈しむ」温かな仁愛の響きがある。"
     }
   ],
-  "related": ["seiten-hakujitsu", "shinshou-hitsubatsu"],
+  "related": [
+    "seiten-hakujitsu",
+    "shinshou-hitsubatsu"
+  ],
   "refs": [
     {
       "title": "原人（維基文庫）",
@@ -40,5 +46,5 @@
     }
   ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

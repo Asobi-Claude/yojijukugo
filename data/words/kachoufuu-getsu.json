@@ -3,7 +3,9 @@
   "word": "花鳥風月",
   "reading": "かちょうふうげつ",
   "meaning": "四季折々の美しい自然の風物や、それを愛でて詩歌・芸術に親しむ風雅な趣のこと。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": null,
   "origin": [
     "特定の漢籍に由来する故事成語ではなく、日本で四字熟語として形を整えた言葉とされる。「花鳥」も「風月」ももともとは中国の漢詩に古くから登場する自然美の表現であり、日本でも奈良・平安時代にはそれぞれ独立した語として『懐風藻』や和歌・漢詩の世界で親しまれていた。",
@@ -31,11 +33,20 @@
       "note": "涼しい風と澄んだ月。自然の爽やかな趣だけでなく、俗世から離れた澄み切った心境のたとえにも使う。"
     }
   ],
-  "related": ["seifuu-meigetsu", "ginpuu-rougetsu", "fuukou-meibi"],
-  "refs": [],
+  "related": [
+    "seifuu-meigetsu",
+    "ginpuu-rougetsu",
+    "fuukou-meibi"
+  ],
+  "refs": [
+    {
+      "title": "花鳥風月（Wikipedia 日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/花鳥風月"
+    }
+  ],
   "uncertain": [
     "四字熟語としての漢籍出典はなく、日本で成立した語とされるため source を null にした。",
     "初出は室町初期の『風姿花伝』や『庭訓往来』とされるが、正確な成立時期は特定されていない。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

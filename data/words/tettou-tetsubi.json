@@ -45,9 +45,14 @@
     "shubii-kkan",
     "shoshikan-tetsu"
   ],
-  "refs": [],
+  "refs": [
+    {
+      "title": "徹頭徹尾（コトバンク）",
+      "url": "https://kotobank.jp/word/%E5%BE%B9%E9%A0%AD%E5%BE%B9%E5%B0%BE"
+    }
+  ],
   "uncertain": [
     "『朱子語類』には「徹頭徹尾」の用例が複数箇所（大学篇など）にあり、巻四・性理一は代表的な一例である。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

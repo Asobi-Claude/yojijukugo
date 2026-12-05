@@ -3,7 +3,10 @@
   "word": "光風霽月",
   "reading": "こうふうせいげつ",
   "meaning": "雨上がりの爽やかな風と澄んだ月のように、心にわだかまりがなく明るく清らかな人柄のこと。また、世の中がよく治まって平和なさま。",
-  "themes": ["人間関係", "判断と心構え"],
+  "themes": [
+    "人間関係",
+    "判断と心構え"
+  ],
   "source": {
     "work": "宋史",
     "section": "道学伝（周敦頤伝）",
@@ -32,7 +35,11 @@
       "note": "清らかな風と明るい月。風雅な自然や俗世を離れた境地を指すのに対し、光風霽月はとくにわだかまりのない立派な人柄や平和な世をたとえることが多い。"
     }
   ],
-  "related": ["seifuu-meigetsu", "ginpuu-rougetsu", "meikyou-shisui"],
+  "related": [
+    "seifuu-meigetsu",
+    "ginpuu-rougetsu",
+    "meikyou-shisui"
+  ],
   "refs": [
     {
       "title": "宋史/卷427（維基文庫）",
@@ -40,5 +47,5 @@
     }
   ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

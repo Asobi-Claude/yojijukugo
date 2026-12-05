@@ -3,7 +3,9 @@
   "word": "一目瞭然",
   "reading": "いちもくりょうぜん",
   "meaning": "ひと目見ただけで、説明を待たずにはっきりと状況や内容がわかること。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": {
     "work": "朱子語類",
     "section": null,
@@ -32,10 +34,18 @@
       "note": "疑う余地がないほどはっきり明白なこと。一目瞭然は「ひと目見ただけで」すぐわかる明快さに焦点がある。"
     }
   ],
-  "related": ["meimei-hakuhaku", "kishisen-mei"],
-  "refs": [],
+  "related": [
+    "meimei-hakuhaku",
+    "kishisen-mei"
+  ],
+  "refs": [
+    {
+      "title": "一目瞭然（コトバンク）",
+      "url": "https://kotobank.jp/word/%E4%B8%80%E7%9B%AE%E7%9E%AD%E7%84%B6"
+    }
+  ],
   "uncertain": [
     "出典は『朱子語類』とされるが、該当巻数および原文の一次テキスト照合が未完了のため section・original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

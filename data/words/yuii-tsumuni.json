@@ -3,7 +3,10 @@
   "word": "唯一無二",
   "reading": "ゆいいつむに",
   "meaning": "この世にただ一つしかなく、並ぶものも代わりになるものも存在しないこと。",
-  "themes": ["判断と心構え", "人間関係"],
+  "themes": [
+    "判断と心構え",
+    "人間関係"
+  ],
   "source": null,
   "origin": [
     "「唯一」はただ一つであること、「無二」は二つとないことを意味し、同じ趣旨の二語を重ねて絶対的な独自性を強調した言葉である。この発想の源流には仏教思想があり、たとえば『法華経』方便品には、仏が説く真実の教えはただ一つの道だけで二つも三つもないという「唯有一乗法、無二亦無三」（のちに四字熟語「無二無三」の由来となる）の教えが説かれている。",
@@ -35,10 +38,20 @@
       "note": "釈迦誕生の言葉に由来し、現代では「自分だけが偉いと思い込む」という否定的な意味で使われやすい。「唯一無二」は肯定的な語。"
     }
   ],
-  "related": ["tenka-musou", "kokushi-musou", "kuuzen-zetsugo", "yuiga-dokuson"],
-  "refs": [],
+  "related": [
+    "tenka-musou",
+    "kokushi-musou",
+    "kuuzen-zetsugo",
+    "yuiga-dokuson"
+  ],
+  "refs": [
+    {
+      "title": "唯一無二（Wikipedia 日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/唯一無二"
+    }
+  ],
   "uncertain": [
     "仏教思想（『法華経』方便品や宋代の仏教書『宗鏡録』など）に連なる語であり、特定の漢籍の故事に由来しないため source を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

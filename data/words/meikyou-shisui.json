@@ -3,7 +3,9 @@
   "word": "明鏡止水",
   "reading": "めいきょうしすい",
   "meaning": "邪念やわだかまりがいっさいなく、鏡や静かな水面のように澄み切って落ち着いた心の境地のこと。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": {
     "work": "荘子",
     "section": "徳充符篇",
@@ -32,7 +34,11 @@
       "note": "落ち着いて動じない態度や判断力。明鏡止水はさらに邪念や迷いを超えた澄み切った内面の境地を指す。"
     }
   ],
-  "related": ["chinchaku-reisei", "reisei-chinchaku", "kidoai-raku"],
+  "related": [
+    "chinchaku-reisei",
+    "reisei-chinchaku",
+    "kidoai-raku"
+  ],
   "refs": [
     {
       "title": "莊子/德充符（維基文庫）",
@@ -42,5 +48,5 @@
   "uncertain": [
     "『荘子』徳充符篇には「止水」の語が見え、「明鏡」は同書応帝王篇などの鏡の比喩とも響き合って後世に四字熟語「明鏡止水」として定着したとされる。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

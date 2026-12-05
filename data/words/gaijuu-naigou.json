@@ -3,7 +3,10 @@
   "word": "外柔内剛",
   "reading": "がいじゅうないごう",
   "meaning": "外見や物腰は穏やかで柔らかいが、心の中には曲げない強い意志を持っていること。",
-  "themes": ["判断と心構え", "人間関係"],
+  "themes": [
+    "判断と心構え",
+    "人間関係"
+  ],
   "source": {
     "work": "晋書",
     "section": "甘卓伝",
@@ -36,10 +39,19 @@
       "note": "内柔外剛と同じく、外見はいかめしいが内心は穏やか、または臆病であることを表す。"
     }
   ],
-  "related": ["naijuu-gaigou", "onko-tokujitsu", "shitsujitsu-goken"],
-  "refs": [],
+  "related": [
+    "naijuu-gaigou",
+    "onko-tokujitsu",
+    "shitsujitsu-goken"
+  ],
+  "refs": [
+    {
+      "title": "外柔内剛（コトバンク）",
+      "url": "https://kotobank.jp/word/%E5%A4%96%E6%9F%94%E5%86%85%E5%89%9B"
+    }
+  ],
   "uncertain": [
     "出典には『晋書』甘卓伝のほか、『新唐書』盧坦伝の「外柔中剛」や宋代の欧陽脩の文章にある「外柔而内剛」などを挙げる説もある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,9 @@
   "word": "千紫万紅",
   "reading": "せんしばんこう",
   "meaning": "赤や紫など色とりどりの花が咲き乱れる春の華やかな景色。転じて、多種多様なものが美しく入り混じるさま。",
-  "themes": ["学びと努力"],
+  "themes": [
+    "学びと努力"
+  ],
   "source": {
     "work": "春日",
     "section": null,
@@ -33,11 +35,19 @@
       "note": "さまざまな花が咲き乱れること、また優れた才能や業績が一斉に現れること。千紫万紅はとくに色彩の豊かさや華やかさに焦点がある。"
     }
   ],
-  "related": ["fuukou-meibi", "shunpuu-taitou"],
-  "refs": [],
+  "related": [
+    "fuukou-meibi",
+    "shunpuu-taitou"
+  ],
+  "refs": [
+    {
+      "title": "千紫万紅（コトバンク）",
+      "url": "https://kotobank.jp/word/%E5%8D%83%E7%B4%AB%E4%B8%87%E7%B4%85"
+    }
+  ],
   "uncertain": [
     "出典は南宋の朱熹『春日』の「万紫千紅」とされるが、一次テキストでの直接照合が未完了のため original・yomikudashi を null にした。",
     "原詩は「万紫千紅」の語順であり、「千紫万紅」はその入れ替え表現として広まったとされる。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

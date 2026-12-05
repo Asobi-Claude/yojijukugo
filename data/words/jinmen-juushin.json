@@ -3,7 +3,9 @@
   "word": "人面獣心",
   "reading": "じんめんじゅうしん",
   "meaning": "顔や姿は人間でありながら、心は獣のように残酷で、恩義や人情・恥をわきまえないこと。また、そのような人物。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "漢書",
     "section": "匈奴伝下・賛",
@@ -37,11 +39,20 @@
       "note": "信義に背き、道義を捨て去ること。人面獣心と重なる場面もあるが、裏切り行為そのものに焦点を当てる。"
     }
   ],
-  "related": ["kogan-muchi", "haishin-kigi", "koumitsu-fukken"],
-  "refs": [],
+  "related": [
+    "kogan-muchi",
+    "haishin-kigi",
+    "koumitsu-fukken"
+  ],
+  "refs": [
+    {
+      "title": "人面獣心（コトバンク）",
+      "url": "https://kotobank.jp/word/%E4%BA%BA%E9%9D%A2%E7%8D%A3%E5%BF%83"
+    }
+  ],
   "uncertain": [
     "『漢書』匈奴伝下・賛の原文は「被髮左袵」など旧字体・異体字で表記されることがあり、本文では新字体に整えた。また訓読には細部の異同がある。",
     "発想の源流として『列子』黄帝篇の類似表現を併せて挙げる説もあるが、該当箇所の原文は直接確認していない。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

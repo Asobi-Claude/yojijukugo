@@ -3,7 +3,10 @@
   "word": "暴虎馮河",
   "reading": "ぼうこひょうが",
   "meaning": "素手で虎に立ち向かい、舟も使わず大河を歩いて渡るような、後先を考えない無謀な勇気のこと。",
-  "themes": ["戦いと勝負", "判断と心構え"],
+  "themes": [
+    "戦いと勝負",
+    "判断と心構え"
+  ],
   "source": {
     "work": "論語",
     "section": "述而篇",
@@ -37,11 +40,20 @@
       "note": "軽率で思慮のない行動をすること。暴虎馮河はとくに勇気と無謀を取り違える文脈で使われる。"
     }
   ],
-  "related": ["keikyomou-dou", "yuumou-kakan", "daitan-futeki"],
-  "refs": [],
+  "related": [
+    "keikyomou-dou",
+    "yuumou-kakan",
+    "daitan-futeki"
+  ],
+  "refs": [
+    {
+      "title": "暴虎馮河（コトバンク）",
+      "url": "https://kotobank.jp/word/%E6%9A%B4%E8%99%8E%E9%A6%AE%E6%B2%B3"
+    }
+  ],
   "uncertain": [
     "『詩経』小雅・小旻篇にも「不敢暴虎、不敢馮河」の一節があり、典拠として『詩経』と『論語』の双方を挙げる辞典がある。",
     "「馮」は「憑」と書かれることもある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

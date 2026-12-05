@@ -3,7 +3,9 @@
   "word": "明明白白",
   "reading": "めいめいはくはく",
   "meaning": "事実や道理がきわめてはっきりしていて、疑いを挟む余地がまったくないさま。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": null,
   "origin": [
     "「はっきりして疑いのないこと」を意味する二字熟語「明白」を、一字ずつ重ねて強めた四字熟語である。宋代の儒学者の講義録である『朱子語類』などで、道理の自明さを強調する口語的な言い回しとして広く使われた。",
@@ -27,10 +29,18 @@
       "note": "ひと目見ただけですぐわかること。明明白白は視覚的なわかりやすさに限らず、事実や理屈が疑いようなく明白であることを強調する。"
     }
   ],
-  "related": ["ichimoku-ryouzen", "seiten-hakujitsu"],
-  "refs": [],
+  "related": [
+    "ichimoku-ryouzen",
+    "seiten-hakujitsu"
+  ],
+  "refs": [
+    {
+      "title": "明明白白（コトバンク）",
+      "url": "https://kotobank.jp/word/%E6%98%8E%E6%98%8E%E7%99%BD%E7%99%BD"
+    }
+  ],
   "uncertain": [
     "特定の漢籍の一節を直接の出典とする語ではなく、宋代以降の語録などで広く使われた「明白」の強調表現であるため source は null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,9 @@
   "word": "同床異夢",
   "reading": "どうしょういむ",
   "meaning": "同じ立場に身を置き、一緒に行動しているように見えながら、内心ではそれぞれ別の思惑や目的を抱いていること。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "龍川文集",
     "section": "与朱元晦秘書書",
@@ -36,11 +38,21 @@
       "note": "目上の人に対して表面だけ従うふりをして、内心では反抗すること。上下関係での裏表を指す点に違いがある。"
     }
   ],
-  "related": ["goetsu-doshu", "menju-fukuhai", "isshindou-tai", "itaidou-shin"],
-  "refs": [],
+  "related": [
+    "goetsu-doshu",
+    "menju-fukuhai",
+    "isshindou-tai",
+    "itaidou-shin"
+  ],
+  "refs": [
+    {
+      "title": "同床異夢（コトバンク）",
+      "url": "https://kotobank.jp/word/%E5%90%8C%E5%BA%8A%E7%95%B0%E5%A4%A2"
+    }
+  ],
   "uncertain": [
     "書名は『陳亮集』とも呼ばれ、原文の表記には「床」「牀」の異同がある。",
     "原文では「同床各做夢」であり、四字熟語「同床異夢」の形に定着した正確な時期は未確認。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

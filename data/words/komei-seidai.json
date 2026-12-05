@@ -3,7 +3,10 @@
   "word": "公明正大",
   "reading": "こうめいせいだい",
   "meaning": "私心や隠し立てが一切なく、公平で正しく堂々としていること。",
-  "themes": ["判断と心構え", "人間関係"],
+  "themes": [
+    "判断と心構え",
+    "人間関係"
+  ],
   "source": {
     "work": "朱子語類",
     "section": "巻七十三",
@@ -32,10 +35,18 @@
       "note": "晴れ渡った青空と輝く太陽のように、心に一点のやましいところがないこと。潔白さの比喩として使われる点に特徴がある。"
     }
   ],
-  "related": ["seiten-hakujitsu", "shitsujitsu-goken"],
-  "refs": [],
+  "related": [
+    "seiten-hakujitsu",
+    "shitsujitsu-goken"
+  ],
+  "refs": [
+    {
+      "title": "公明正大（コトバンク）",
+      "url": "https://kotobank.jp/word/%E5%85%AC%E6%98%8E%E6%AD%A3%E5%A4%A7"
+    }
+  ],
   "uncertain": [
     "『朱子語類』の原文は「光明正大」であり、「公明正大」という表記への変化がいつ定着したかは確認できていない。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

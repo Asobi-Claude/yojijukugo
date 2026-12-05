@@ -3,7 +3,10 @@
   "word": "付和雷同",
   "reading": "ふわらいどう",
   "meaning": "自分のしっかりした考えを持たず、他人の意見や行動に安易に同調すること。",
-  "themes": ["人間関係", "判断と心構え"],
+  "themes": [
+    "人間関係",
+    "判断と心構え"
+  ],
   "source": {
     "work": "礼記",
     "section": "曲礼上",
@@ -36,10 +39,18 @@
       "note": "周囲と同じ行動をとることを表す慣用句。付和雷同のほうが、思慮なく意見に同調する批判的な語気が強い。"
     }
   ],
-  "related": ["iku-doon", "yuju-fudan"],
-  "refs": [],
+  "related": [
+    "iku-doon",
+    "yuju-fudan"
+  ],
+  "refs": [
+    {
+      "title": "付和雷同（コトバンク）",
+      "url": "https://kotobank.jp/word/%E4%BB%98%E5%92%8C%E9%9B%B7%E5%90%8C"
+    }
+  ],
   "uncertain": [
     "『礼記』曲礼上の原文にあるのは「雷同」のみで、「付和」を冠した四字熟語としての成立時期は確認できていない。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

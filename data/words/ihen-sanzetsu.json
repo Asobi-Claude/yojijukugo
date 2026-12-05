@@ -3,7 +3,9 @@
   "word": "韋編三絶",
   "reading": "いへんさんぜつ",
   "meaning": "同じ書物を何度も繰り返し熱心に熟読し、学問に深く打ち込むこと。",
-  "themes": ["学びと努力"],
+  "themes": [
+    "学びと努力"
+  ],
   "source": {
     "work": "史記",
     "section": "孔子世家",
@@ -32,10 +34,19 @@
       "note": "数多くの書物を広く読み、よく記憶していること。一冊を深く繰り返し読む韋編三絶とは対照的な学び方である。"
     }
   ],
-  "related": ["keiso-setsuan", "onko-chishin", "hakuran-kyoki"],
-  "refs": [],
+  "related": [
+    "keiso-setsuan",
+    "onko-chishin",
+    "hakuran-kyoki"
+  ],
+  "refs": [
+    {
+      "title": "韋編三絶（コトバンク）",
+      "url": "https://kotobank.jp/word/%E9%9F%8B%E7%B7%A8%E4%B8%89%E7%B5%B6"
+    }
+  ],
   "uncertain": [
     "『史記』孔子世家の記述では孔子が十翼（序・彖など）を著したとするが、現代の文献学では十翼の成立を戦国〜漢代以降とする見解が有力である。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

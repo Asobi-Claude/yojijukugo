@@ -3,7 +3,10 @@
   "word": "閑話休題",
   "reading": "かんわきゅうだい",
   "meaning": "余談や無駄話を切り上げて、話を本筋へ戻すときに用いる言葉。「それはさておき」の意。",
-  "themes": ["人間関係", "学びと努力"],
+  "themes": [
+    "人間関係",
+    "学びと努力"
+  ],
   "source": {
     "work": "水滸伝",
     "section": null,
@@ -33,9 +36,14 @@
     }
   ],
   "related": [],
-  "refs": [],
+  "refs": [
+    {
+      "title": "閑話休題（コトバンク）",
+      "url": "https://kotobank.jp/word/%E9%96%91%E8%A9%B1%E4%BC%91%E9%A1%8C"
+    }
+  ],
   "uncertain": [
     "『水滸伝』等の明代白話小説に頻出する常套句に由来するが、特定箇所の一次テキスト照合は未完了のため section・original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

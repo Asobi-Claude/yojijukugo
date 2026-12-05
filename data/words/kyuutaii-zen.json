@@ -3,7 +3,9 @@
   "word": "旧態依然",
   "reading": "きゅうたいいぜん",
   "meaning": "昔ながらの状態ややり方がそのまま続いており、少しも進歩や変化がないこと。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": null,
   "origin": [
     "特定の漢籍の故事に由来するものではなく、「旧態」と「依然」という二つの漢語を組み合わせて作られた四字熟語とされる。「旧態」は古いありさまや昔ながらの体制、「依然」はもとの状態に依りかかったまま変わらない様子を意味する。",
@@ -32,10 +34,19 @@
       "note": "長い年月がたっても少しも変わらず、進歩がないこと。また、変わらぬ姿勢を貫くことにも使う。"
     }
   ],
-  "related": ["injun-kosoku", "juuneni-chijitsu", "shinkii-tten"],
-  "refs": [],
+  "related": [
+    "injun-kosoku",
+    "juuneni-chijitsu",
+    "shinkii-tten"
+  ],
+  "refs": [
+    {
+      "title": "旧態依然（コトバンク）",
+      "url": "https://kotobank.jp/word/%E6%97%A7%E6%85%8B%E4%BE%9D%E7%84%B6"
+    }
+  ],
   "uncertain": [
     "特定の漢籍出典はなく、漢語の「旧態」と「依然」を組み合わせて近代以降の日本で定着した語とされるため source を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

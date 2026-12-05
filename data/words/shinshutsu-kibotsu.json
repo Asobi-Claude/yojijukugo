@@ -3,7 +3,9 @@
   "word": "神出鬼没",
   "reading": "しんしゅつきぼつ",
   "meaning": "どこに現れどこへ消えるかまったく予測がつかないほど、動きが自由自在ですばやいこと。",
-  "themes": ["戦いと勝負"],
+  "themes": [
+    "戦いと勝負"
+  ],
   "source": {
     "work": "淮南子",
     "section": "兵略訓",
@@ -36,10 +38,19 @@
       "note": "激しい風や雷のように動きがきわめて速いこと。予測不能さよりもスピードと勢いを強調する。"
     }
   ],
-  "related": ["hengen-jizai", "shippuujin-rai", "heiki-shinsoku"],
-  "refs": [],
+  "related": [
+    "hengen-jizai",
+    "shippuujin-rai",
+    "heiki-shinsoku"
+  ],
+  "refs": [
+    {
+      "title": "神出鬼没（Wikipedia 日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/神出鬼没"
+    }
+  ],
   "uncertain": [
     "『淮南子』兵略訓の原文は「神出而鬼行」であり、「神出鬼没」の四字形は後世（唐代以降の文献など）に変化・定着したとされる。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

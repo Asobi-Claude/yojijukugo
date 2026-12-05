@@ -3,7 +3,10 @@
   "word": "巧遅拙速",
   "reading": "こうちせっそく",
   "meaning": "出来栄えは巧みだが時間がかかりすぎるやり方と、出来は多少つたなくても素早く仕上げるやり方の対比。転じて、後者のほうが優れていること。",
-  "themes": ["戦いと勝負", "判断と心構え"],
+  "themes": [
+    "戦いと勝負",
+    "判断と心構え"
+  ],
   "source": {
     "work": "孫子",
     "section": "作戦篇",
@@ -33,10 +36,19 @@
       "note": "戦では神業のように速い行動が最も大切だという語。巧遅拙速は「出来の巧みさと遅さ」と「つたなさと速さ」の対比に焦点がある。"
     }
   ],
-  "related": ["heiki-shinsoku", "sente-hissho", "furin-kazan"],
-  "refs": [],
+  "related": [
+    "heiki-shinsoku",
+    "sente-hissho",
+    "furin-kazan"
+  ],
+  "refs": [
+    {
+      "title": "巧遅拙速（Weblio辞書）",
+      "url": "https://www.weblio.jp/content/%E5%B7%A7%E9%81%85%E6%8B%99%E9%80%9F"
+    }
+  ],
   "uncertain": [
     "『孫子』原文にあるのは「拙速」と「巧之久」であり、「巧遅拙速」の四字熟語として定着した時期は確認できていない。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

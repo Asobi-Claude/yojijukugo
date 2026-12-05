@@ -3,7 +3,9 @@
   "word": "博覧強記",
   "reading": "はくらんきょうき",
   "meaning": "数多くの書物を広く読み通しており、その内容を驚くほどよく記憶していること。",
-  "themes": ["学びと努力"],
+  "themes": [
+    "学びと努力"
+  ],
   "source": {
     "work": "礼記",
     "section": "曲礼上",
@@ -32,10 +34,19 @@
       "note": "一冊の書物を革紐が切れるほど繰り返し精読すること。広く多くの書物を読んで記憶する博覧強記とは、学びの方向性が対照的である。"
     }
   ],
-  "related": ["ihen-sanzetsu", "onko-chishin", "saishoku-kenbi"],
-  "refs": [],
+  "related": [
+    "ihen-sanzetsu",
+    "onko-chishin",
+    "saishoku-kenbi"
+  ],
+  "refs": [
+    {
+      "title": "博覧強記（コトバンク）",
+      "url": "https://kotobank.jp/word/%E5%8D%9A%E8%A6%A7%E5%BC%B7%E8%A8%98"
+    }
+  ],
   "uncertain": [
     "『礼記』曲礼上の原文は「博聞強識」であり、『史記』『荀子』では「博聞強志」、『韓詩外伝』では「博聞強記」と表記される。「博覧強記」の四字そのものの初出文献は確認できていない。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

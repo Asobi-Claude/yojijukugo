@@ -3,7 +3,10 @@
   "word": "堅忍不抜",
   "reading": "けんにんふばつ",
   "meaning": "どんなにつらい困難や逆境にさらされても、強い意志をもって耐え抜き、決して心を動かさないこと。",
-  "themes": ["学びと努力", "判断と心構え"],
+  "themes": [
+    "学びと努力",
+    "判断と心構え"
+  ],
   "source": {
     "work": "晁錯論",
     "section": null,
@@ -32,10 +35,19 @@
       "note": "どんな困難や圧力にも心がたわまず屈服しないこと。堅忍不抜は「耐え忍んで動じない」忍耐の側面がやや強い。"
     }
   ],
-  "related": ["futo-fukutsu", "kannan-shinku", "taizen-jijaku"],
-  "refs": [],
+  "related": [
+    "futo-fukutsu",
+    "kannan-shinku",
+    "taizen-jijaku"
+  ],
+  "refs": [
+    {
+      "title": "堅忍不抜（コトバンク）",
+      "url": "https://kotobank.jp/word/%E5%A0%85%E5%BF%8D%E4%B8%8D%E6%8A%9C"
+    }
+  ],
   "uncertain": [
     "蘇軾の単独の論説『晁錯論』（『東坡全集』等に所収）からの引用であるため、source.section は null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

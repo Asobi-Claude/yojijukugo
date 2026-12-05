@@ -3,7 +3,9 @@
   "word": "抱腹絶倒",
   "reading": "ほうふくぜっとう",
   "meaning": "腹を抱えてひっくり返るほど、こらえきれずに大笑いすること。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "史記",
     "section": "日者列伝",
@@ -33,10 +35,18 @@
       "note": "顔をほころばせてにっこり笑うこと。穏やかな微笑みを指し、大爆笑を表す「抱腹絶倒」とは笑いの度合いが大きく異なる。"
     }
   ],
-  "related": ["hagan-issho", "kidoai-raku"],
-  "refs": [],
+  "related": [
+    "hagan-issho",
+    "kidoai-raku"
+  ],
+  "refs": [
+    {
+      "title": "抱腹絶倒（Weblio辞書）",
+      "url": "https://www.weblio.jp/content/%E6%8A%B1%E8%85%B9%E7%B5%B6%E5%80%92"
+    }
+  ],
   "uncertain": [
     "『史記』日者列伝は前半の「捧腹（抱腹）」の典拠であり、後半の「絶倒」は『晋書』衛玠伝などに用例がある。四字熟語「抱腹絶倒」の形は両者を合わせた後世の結合である。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

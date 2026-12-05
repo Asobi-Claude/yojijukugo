@@ -3,7 +3,10 @@
   "word": "軽佻浮薄",
   "reading": "けいちょうふはく",
   "meaning": "言動や考え方が軽はずみで落ち着きがなく、誠実さや深みに欠けて浮ついていること。",
-  "themes": ["人間関係", "判断と心構え"],
+  "themes": [
+    "人間関係",
+    "判断と心構え"
+  ],
   "source": null,
   "origin": [
     "軽々しいさまを表す「軽佻」と、浅はかで浮ついたさまを示す「浮薄」を重ねた四字熟語である。「佻」は軽率で落ち着きがないこと、「浮薄」は中身が薄く風に流されるように定見がないことを意味する。",
@@ -27,10 +30,18 @@
       "note": "飾り気がなくまじめで心身がたくましいこと。軽佻浮薄の対義語としてよく挙げられる。"
     }
   ],
-  "related": ["ishiha-kujaku", "onko-tokujitsu"],
-  "refs": [],
+  "related": [
+    "ishiha-kujaku",
+    "onko-tokujitsu"
+  ],
+  "refs": [
+    {
+      "title": "軽佻浮薄（コトバンク）",
+      "url": "https://kotobank.jp/word/%E8%BB%BD%E4%BD%BB%E6%B5%AE%E8%96%84"
+    }
+  ],
   "uncertain": [
     "特定の漢籍の一節を直接の出典とする語ではなく、二語「軽佻」「浮薄」の結合表現であるため source は null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

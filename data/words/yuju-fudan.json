@@ -3,7 +3,10 @@
   "word": "優柔不断",
   "reading": "ゆうじゅうふだん",
   "meaning": "気が弱くぐずぐずしていて、なかなか物事の決断を下せないこと。",
-  "themes": ["判断と心構え", "人間関係"],
+  "themes": [
+    "判断と心構え",
+    "人間関係"
+  ],
   "source": {
     "work": "漢書",
     "section": "元帝紀・賛",
@@ -32,10 +35,19 @@
       "note": "静かに深く考え込むこと。思慮深い肯定的な姿勢を指し、決断できない優柔不断とは意味合いが異なる。"
     }
   ],
-  "related": ["chinshi-mokko", "fuwa-raido", "itto-ryodan"],
-  "refs": [],
+  "related": [
+    "chinshi-mokko",
+    "fuwa-raido",
+    "itto-ryodan"
+  ],
+  "refs": [
+    {
+      "title": "優柔不断（Wikipedia 日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/優柔不断"
+    }
+  ],
   "uncertain": [
     "『漢書』元帝紀・賛の原文は「優游不斷」であり、「優柔不断」の表記へ変わった正確な初出時期は確認できていない。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

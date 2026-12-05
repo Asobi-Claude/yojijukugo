@@ -3,7 +3,10 @@
   "word": "鶏鳴狗盗",
   "reading": "けいめいくとう",
   "meaning": "取るに足らない小さな特技でも思いがけない場面で役立つこと、または卑しい小細工やそれを働く人物のこと。",
-  "themes": ["人間関係", "判断と心構え"],
+  "themes": [
+    "人間関係",
+    "判断と心構え"
+  ],
   "source": {
     "work": "史記",
     "section": "孟嘗君列伝",
@@ -32,10 +35,18 @@
       "note": "立派な看板を掲げながら粗悪な中身を売ること。「狗」の字が共通するが意味はまったく異なる。"
     }
   ],
-  "related": ["tekizai-tekisho", "kishi-kaisei"],
-  "refs": [],
+  "related": [
+    "tekizai-tekisho",
+    "kishi-kaisei"
+  ],
+  "refs": [
+    {
+      "title": "鶏鳴狗盗（コトバンク）",
+      "url": "https://kotobank.jp/word/%E9%B6%8F%E9%B3%B4%E7%8B%97%E7%9B%97"
+    }
+  ],
   "uncertain": [
     "故事の出典は『史記』孟嘗君列伝だが、四字のまとまった表現としては北宋の王安石『読孟嘗君伝』の「鶏鳴狗盗之雄」に拠るとされる。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,9 @@
   "word": "五風十雨",
   "reading": "ごふうじゅうう",
   "meaning": "気候が農作物の生育にとって理想的におだやかで順調であること。転じて、世の中が平和で穏やかに治まっていること。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": {
     "work": "論衡",
     "section": "是応篇",
@@ -32,10 +34,17 @@
       "note": "世の中が争いなく平和に治まっている状態そのものを指す。五風十雨は農作に適した穏やかな気候を通じて平和を表す。"
     }
   ],
-  "related": ["fuukou-meibi"],
-  "refs": [],
+  "related": [
+    "fuukou-meibi"
+  ],
+  "refs": [
+    {
+      "title": "五風十雨（コトバンク）",
+      "url": "https://kotobank.jp/word/%E4%BA%94%E9%A2%A8%E5%8D%81%E9%9B%A8"
+    }
+  ],
   "uncertain": [
     "『論衡』是応篇の該当原文は一次テキストでの直接照合が未完了のため original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

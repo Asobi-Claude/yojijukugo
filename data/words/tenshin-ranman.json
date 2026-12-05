@@ -3,7 +3,9 @@
   "word": "天真爛漫",
   "reading": "てんしんらんまん",
   "meaning": "うわべを飾らず、生まれもったままの純真さで明るく無邪気なさま。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "南村輟耕録",
     "section": null,
@@ -32,7 +34,9 @@
       "note": "わざとらしさがなく自然で完璧なさま。天真爛漫はとくに子どもらしい無邪気さや明るさに焦点がある。"
     }
   ],
-  "related": ["teni-muho"],
+  "related": [
+    "teni-muho"
+  ],
   "refs": [
     {
       "title": "天真爛漫（Wikipedia 日本語版）",
@@ -42,5 +46,5 @@
   "uncertain": [
     "出典は元・陶宗儀『南村輟耕録』とされるが、該当巻数・原文の一次テキスト照合が未完了のため section・original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

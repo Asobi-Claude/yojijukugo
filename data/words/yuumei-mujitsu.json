@@ -3,7 +3,10 @@
   "word": "有名無実",
   "reading": "ゆうめいむじつ",
   "meaning": "名前や肩書、制度の形ばかりは立派に存在しているのに、それに見合う中身や実質がまったく伴っていないこと。",
-  "themes": ["判断と心構え", "人間関係"],
+  "themes": [
+    "判断と心構え",
+    "人間関係"
+  ],
   "source": {
     "work": "国語",
     "section": "晋語八",
@@ -32,11 +35,18 @@
       "note": "立派な看板を掲げて粗悪な中身を売ること。意図的に偽るニュアンスが強い点で、単なる形骸化も含む有名無実と異なる。"
     }
   ],
-  "related": ["taigimei-bun"],
-  "refs": [],
+  "related": [
+    "taigimei-bun"
+  ],
+  "refs": [
+    {
+      "title": "有名無実（コトバンク）",
+      "url": "https://kotobank.jp/word/%E6%9C%89%E5%90%8D%E7%84%A1%E5%AE%9F"
+    }
+  ],
   "uncertain": [
     "『国語』晋語八の該当原文は一次テキストでの直接照合が未完了のため original・yomikudashi を null にした。",
     "出典には『国語』のほか、後世の史書や『礼記』などの類似表現を挙げる説もある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

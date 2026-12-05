@@ -3,7 +3,10 @@
   "word": "内柔外剛",
   "reading": "ないじゅうがいごう",
   "meaning": "見た目の言動は強気で立派に見えるが、心の内面は臆病で弱いこと。",
-  "themes": ["人間関係", "判断と心構え"],
+  "themes": [
+    "人間関係",
+    "判断と心構え"
+  ],
   "source": {
     "work": "易経",
     "section": "否・彖伝",
@@ -36,8 +39,17 @@
       "note": "表面だけ従順に見せて内心で背くこと。外見と内面のギャップという点では似るが、強弱ではなく服従と反抗の対比を表す。"
     }
   ],
-  "related": ["gaijuu-naigou", "menju-fukuhai", "taigen-sougo"],
-  "refs": [],
+  "related": [
+    "gaijuu-naigou",
+    "menju-fukuhai",
+    "taigen-sougo"
+  ],
+  "refs": [
+    {
+      "title": "内柔外剛（コトバンク）",
+      "url": "https://kotobank.jp/word/%E5%86%85%E6%9F%94%E5%A4%96%E5%89%9B"
+    }
+  ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,9 @@
   "word": "金科玉条",
   "reading": "きんかぎょくじょう",
   "meaning": "最も大切で絶対的なよりどころとすべき法律や規則、行動の基準のこと。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": {
     "work": "文選",
     "section": "揚雄「劇秦美新」",
@@ -32,8 +34,16 @@
       "note": "どれほど長い年月が過ぎても決して変わらないこと。規則よりも真理や本質に対して使う。"
     }
   ],
-  "related": ["banko-fueki", "kyuutaii-zen"],
-  "refs": [],
+  "related": [
+    "banko-fueki",
+    "kyuutaii-zen"
+  ],
+  "refs": [
+    {
+      "title": "金科玉条（コトバンク）",
+      "url": "https://kotobank.jp/word/%E9%87%91%E7%A7%91%E7%8E%89%E6%9D%A1"
+    }
+  ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

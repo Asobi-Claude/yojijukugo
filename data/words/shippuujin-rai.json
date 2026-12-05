@@ -3,7 +3,10 @@
   "word": "疾風迅雷",
   "reading": "しっぷうじんらい",
   "meaning": "吹き抜ける激しい風と轟く雷のように、行動や事態の変化が極めて素早く、勢いがすさまじいさま。",
-  "themes": ["戦いと勝負", "判断と心構え"],
+  "themes": [
+    "戦いと勝負",
+    "判断と心構え"
+  ],
   "source": {
     "work": "礼記",
     "section": "玉藻篇",
@@ -38,11 +41,20 @@
       "note": "『孫子』に基づく軍隊の動静四つの理想（疾如風・徐如林・侵掠如火・不動如山）をまとめた語。疾風迅雷は速さと激しさに焦点を絞る。"
     }
   ],
-  "related": ["denkou-sekka", "furin-kazan", "heiki-shinsoku"],
-  "refs": [],
+  "related": [
+    "denkou-sekka",
+    "furin-kazan",
+    "heiki-shinsoku"
+  ],
+  "refs": [
+    {
+      "title": "疾風迅雷（コトバンク）",
+      "url": "https://kotobank.jp/word/%E7%96%BE%E9%A2%A8%E8%BF%85%E9%9B%B7"
+    }
+  ],
   "uncertain": [
     "『礼記』玉藻篇の訓読・句読点には文献により細部の異同がある。",
     "『礼記』では本来、激しい天候に対して身を正す礼の文脈であり、素早い行動の比喩として定着した詳しい時期・経緯は確認していない。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }
