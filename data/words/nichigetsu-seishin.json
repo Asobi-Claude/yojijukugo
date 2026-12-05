@@ -3,7 +3,9 @@
   "word": "日月星辰",
   "reading": "にちげつせいしん",
   "meaning": "太陽・月・星・星座という、空に輝くすべての天体の総称。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": {
     "work": "書経",
     "section": "堯典",
@@ -34,11 +36,19 @@
       "note": "宇宙に存在するありとあらゆる事物・現象のこと。日月星辰はそのうち空の天体に限定して指す。"
     }
   ],
-  "related": ["shinra-banshou", "tenpen-chii"],
-  "refs": [],
+  "related": [
+    "shinra-banshou",
+    "tenpen-chii"
+  ],
+  "refs": [
+    {
+      "title": "尚書/堯典（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/尚書/堯典"
+    }
+  ],
   "uncertain": [
     "『書経』「堯典」のほか『礼記』「月令」や『荀子』「天論篇」など複数の古典に見える語であり、代表的な古例として『書経』「堯典」を挙げた。",
     "読みには「にちげつせいしん」のほか「じつげつせいしん」もある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,9 @@
   "word": "蛍窓雪案",
   "reading": "けいそうせつあん",
   "meaning": "貧しさや厳しい環境に耐えながら、あらゆる工夫をして懸命に学問に励むこと。",
-  "themes": ["学びと努力"],
+  "themes": [
+    "学びと努力"
+  ],
   "source": {
     "work": "晋書",
     "section": "車胤伝",
@@ -36,11 +38,19 @@
       "note": "一冊の書物を革紐が切れるほど繰り返し読み込むこと。蛍窓雪案は貧しさや厳しい環境での苦学を表す。"
     }
   ],
-  "related": ["ihen-sanzetsu", "mobo-sansen"],
-  "refs": [],
+  "related": [
+    "ihen-sanzetsu",
+    "mobo-sansen"
+  ],
+  "refs": [
+    {
+      "title": "晉書/卷083（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/晉書/卷083"
+    }
+  ],
   "uncertain": [
     "車胤の故事は『晋書』車胤伝、孫康の故事は『孫氏世録』（『蒙求』注などに引用）と別の文献に由来するため、source には『晋書』車胤伝の原文のみを掲げた。",
     "「蛍窓雪案」という四字熟語そのものの初出文献は確認できていない。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

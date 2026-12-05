@@ -3,7 +3,10 @@
   "word": "開門揖盗",
   "reading": "かいもんゆうとう",
   "meaning": "みずから油断や不注意を犯して、わざわざ災難や悪人を招き入れてしまうことのたとえ。",
-  "themes": ["判断と心構え", "戦いと勝負"],
+  "themes": [
+    "判断と心構え",
+    "戦いと勝負"
+  ],
   "source": {
     "work": "三国志",
     "section": "呉書・呉主伝（孫権伝）",
@@ -34,8 +37,16 @@
       "note": "気を抜くことが失敗の大きな原因になるという一般的な戒め。開門揖盗は、わざわざ敵や災いを呼び込むほどの無防備さを強く風刺する。"
     }
   ],
-  "related": ["yudantai-teki", "naiyu-gaikan"],
-  "refs": [],
+  "related": [
+    "yudantai-teki",
+    "naiyu-gaikan"
+  ],
+  "refs": [
+    {
+      "title": "三國志/卷47（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷47"
+    }
+  ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

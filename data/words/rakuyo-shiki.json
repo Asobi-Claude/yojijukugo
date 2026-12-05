@@ -3,7 +3,10 @@
   "word": "洛陽紙貴",
   "reading": "らくようしき",
   "meaning": "優れた書物や作品が世間で大変な評判を呼び、飛ぶように売れ広まることのたとえ。",
-  "themes": ["学びと努力", "人間関係"],
+  "themes": [
+    "学びと努力",
+    "人間関係"
+  ],
   "source": {
     "work": "晋書",
     "section": "文苑伝・左思伝",
@@ -33,10 +36,17 @@
       "note": "詩歌や言葉、話題などが多くの人々の口にのぼり広く親しまれること。洛陽紙貴はとくに著作物の大評判と売れ行きを指す。"
     }
   ],
-  "related": ["hakuran-kyoki"],
-  "refs": [],
+  "related": [
+    "hakuran-kyoki"
+  ],
+  "refs": [
+    {
+      "title": "晉書/卷092（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/晉書/卷092"
+    }
+  ],
   "uncertain": [
     "『三都賦』の執筆年数を「十年」とする記述は『晋書』左思伝の本文にあるが、実態としては誇張を含む文学的表現とも見られる。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

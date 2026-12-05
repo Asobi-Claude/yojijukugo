@@ -3,7 +3,10 @@
   "word": "青雲之志",
   "reading": "せいうんのこころざし",
   "meaning": "高い理想を掲げて立身出世し、世の中で大きな働きをしようとする気高い志。",
-  "themes": ["学びと努力", "判断と心構え"],
+  "themes": [
+    "学びと努力",
+    "判断と心構え"
+  ],
   "source": {
     "work": "滕王閣序",
     "section": null,
@@ -37,11 +40,21 @@
       "note": "最初に立てた志を最後まで貫き通すこと。青雲之志は志の高さ・気宇の大きさに焦点がある。"
     }
   ],
-  "related": ["risshin-shusse", "shoshikan-tetsu", "taigan-jouju"],
-  "refs": [],
+  "related": [
+    "risshin-shusse",
+    "shoshikan-tetsu",
+    "taigan-jouju"
+  ],
+  "refs": [
+    {
+      "title": "滕王閣序（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/滕王閣序"
+    }
+  ],
   "uncertain": [
     "作者は初唐の詩人・王勃。作品名は『秋日登洪府滕王閣餞別序』とも呼ばれる。",
-    "「青雲」を高位高官や立身出世のたとえとする表現自体は、『史記』范雎蔡沢列伝の「自致於青雲之上」などさらに古くから見える。"
+    "「青雲」を高位高官や立身出世のたとえとする表現自体は、『史記』范雎蔡沢列伝の「自致於青雲之上」などさらに古くから見える。",
+    "Wikisource本文では「窮且益堅」の「且」を「當」、「志」を「望」とする異文も注記されている。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

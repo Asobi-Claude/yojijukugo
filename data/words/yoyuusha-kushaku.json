@@ -3,7 +3,10 @@
   "word": "余裕綽々",
   "reading": "よゆうしゃくしゃく",
   "meaning": "気持ちや力に十分なゆとりがあり、少しも焦らずゆったりと落ち着き払っているさま。",
-  "themes": ["判断と心構え", "戦いと勝負"],
+  "themes": [
+    "判断と心構え",
+    "戦いと勝負"
+  ],
   "source": {
     "work": "孟子",
     "section": "公孫丑章句下",
@@ -37,8 +40,18 @@
       "note": "大事に臨んでも慌てず、ゆったりと普段どおり振る舞うこと。「余裕綽々」より荘重な響きがある。"
     }
   ],
-  "related": ["taizen-jijaku", "shouyou-jijaku", "yuuyuu-jiteki", "shunpuu-taitou"],
-  "refs": [],
+  "related": [
+    "taizen-jijaku",
+    "shouyou-jijaku",
+    "yuuyuu-jiteki",
+    "shunpuu-taitou"
+  ],
+  "refs": [
+    {
+      "title": "孟子/公孫丑下（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/孟子/公孫丑下"
+    }
+  ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

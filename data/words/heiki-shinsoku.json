@@ -3,7 +3,10 @@
   "word": "兵貴神速",
   "reading": "へいきしんそく",
   "meaning": "戦においては、敵に備える隙を与えないほど神業のように素早く動くことが何より大切であること。",
-  "themes": ["戦いと勝負", "判断と心構え"],
+  "themes": [
+    "戦いと勝負",
+    "判断と心構え"
+  ],
   "source": {
     "work": "三国志",
     "section": "魏書・郭嘉伝",
@@ -33,10 +36,19 @@
       "note": "完成度を求めて遅れるより、多少粗くても速く仕上げるほうがよいという対比。兵貴神速は迅速さそのものの重要性を端的に述べる。"
     }
   ],
-  "related": ["kochi-sessoku", "sente-hissho", "furin-kazan"],
-  "refs": [],
+  "related": [
+    "kochi-sessoku",
+    "sente-hissho",
+    "furin-kazan"
+  ],
+  "refs": [
+    {
+      "title": "三國志/卷14（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷14"
+    }
+  ],
   "uncertain": [
     "『三国志』魏書・郭嘉伝の原文は版本によって句読や用字にわずかな異同がある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

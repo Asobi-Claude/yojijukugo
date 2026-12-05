@@ -3,7 +3,9 @@
   "word": "孤掌難鳴",
   "reading": "こしょうなんめい",
   "meaning": "片手だけでは拍手の音が出ないように、自分一人の力や協力者のない状態では物事を成し遂げられないこと。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "韓非子",
     "section": "功名篇",
@@ -37,10 +39,18 @@
       "note": "味方がない中で一人懸命に戦い抜く積極的な姿勢を表す。孤掌難鳴は一人の限界を示す。"
     }
   ],
-  "related": ["koritsu-muen", "kogunfun-tou"],
-  "refs": [],
+  "related": [
+    "koritsu-muen",
+    "kogunfun-tou"
+  ],
+  "refs": [
+    {
+      "title": "韓非子/功名（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/韓非子/功名"
+    }
+  ],
   "uncertain": [
     "『韓非子』功名篇にあるのは「一手独拍、雖疾無声」であり、「孤掌難鳴」の四字形自体は後世（宋〜元・明代以降）に定着した表現とされる。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

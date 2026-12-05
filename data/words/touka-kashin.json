@@ -3,7 +3,9 @@
   "word": "燈火可親",
   "reading": "とうかかしん",
   "meaning": "秋の夜長は涼しく過ごしやすいので、明かりの下で静かに書物を読むのにふさわしいということ。",
-  "themes": ["学びと努力"],
+  "themes": [
+    "学びと努力"
+  ],
   "source": {
     "work": "韓昌黎集",
     "section": "巻六・符読書城南",
@@ -27,13 +29,28 @@
     ]
   },
   "confusables": [
-    { "word": "蛍窓雪案", "note": "季節の快適さではなく、貧しい中でも蛍や雪の明かりを頼りに苦学する並々ならぬ努力をたたえる語。" },
-    { "word": "晴耕雨読", "note": "晴れた日に畑を耕し、雨の日に書を読むという、俗世を離れた穏やかな暮らしぶり全般を指す。" }
+    {
+      "word": "蛍窓雪案",
+      "note": "季節の快適さではなく、貧しい中でも蛍や雪の明かりを頼りに苦学する並々ならぬ努力をたたえる語。"
+    },
+    {
+      "word": "晴耕雨読",
+      "note": "晴れた日に畑を耕し、雨の日に書を読むという、俗世を離れた穏やかな暮らしぶり全般を指す。"
+    }
   ],
-  "related": ["keiso-setsuan", "ihen-sanzetsu", "seikouu-doku"],
-  "refs": [],
+  "related": [
+    "keiso-setsuan",
+    "ihen-sanzetsu",
+    "seikouu-doku"
+  ],
+  "refs": [
+    {
+      "title": "符讀書城南（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/符讀書城南"
+    }
+  ],
   "uncertain": [
     "韓愈の文集名は『韓昌黎集』『昌黎先生集』などの呼び方がある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,10 @@
   "word": "奇貨可居",
   "reading": "きかかきょ",
   "meaning": "めったにない掘り出し物や好機を見逃さず、将来の大きな利益のために手元に押さえておくこと。",
-  "themes": ["判断と心構え", "戦いと勝負"],
+  "themes": [
+    "判断と心構え",
+    "戦いと勝負"
+  ],
   "source": {
     "work": "史記",
     "section": "呂不韋列伝",
@@ -38,10 +41,18 @@
       "note": "物事が起こる前に将来を見通す優れた見識。奇貨可居はそれを行動（確保・投資）に移すところまで含む。"
     }
   ],
-  "related": ["senken-nomei", "senzai-ichigu"],
-  "refs": [],
+  "related": [
+    "senken-nomei",
+    "senzai-ichigu"
+  ],
+  "refs": [
+    {
+      "title": "史記/卷085（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷085"
+    }
+  ],
   "uncertain": [
     "読みは四字熟語として「きかかきょ」とするほか、訓読の「きかおくべし」も広く用いられる。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

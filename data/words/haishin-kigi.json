@@ -3,7 +3,9 @@
   "word": "背信棄義",
   "reading": "はいしんきぎ",
   "meaning": "信頼や約束を裏切り、人として守るべき道義や恩義を投げ捨てること。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "北史",
     "section": "周紀下",
@@ -37,10 +39,18 @@
       "note": "受けた恩を忘れて義理に背くこと。背信棄義とほぼ同義だが、忘恩背義は「恩を忘れる」点がより前面に出る。"
     }
   ],
-  "related": ["menju-fukuhai", "koumitsu-fukken"],
-  "refs": [],
+  "related": [
+    "menju-fukuhai",
+    "koumitsu-fukken"
+  ],
+  "refs": [
+    {
+      "title": "北史/卷010（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/北史/卷010"
+    }
+  ],
   "uncertain": [
     "『北史』周紀下の原文にある表現は「背惠怒鄰、棄信忘義」であり、「背信棄義」の四字そのままの初出時期や文献は確認できていない。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

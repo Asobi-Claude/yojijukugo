@@ -3,7 +3,10 @@
   "word": "日暮途遠",
   "reading": "にちぼとえん",
   "meaning": "日は暮れたのに目的地までの道がまだ遠いこと。転じて、年老いて残された時間が少ないのに目的を遂げられず焦るさま。",
-  "themes": ["戦いと勝負", "判断と心構え"],
+  "themes": [
+    "戦いと勝負",
+    "判断と心構え"
+  ],
   "source": {
     "work": "史記",
     "section": "伍子胥列伝",
@@ -33,10 +36,18 @@
       "note": "日が暮れて道も行き詰まり、進退窮まること。目的地がまだ遠い日暮途遠より絶望的なニュアンスが強い。"
     }
   ],
-  "related": ["gashin-shotan", "fugu-taiten"],
-  "refs": [],
+  "related": [
+    "gashin-shotan",
+    "fugu-taiten"
+  ],
+  "refs": [
+    {
+      "title": "史記/卷066（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷066"
+    }
+  ],
   "uncertain": [
     "『史記』の原文では「暮」の古字である「莫」が用いられ、「途」を「塗」とするテキストもある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

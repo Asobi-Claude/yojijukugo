@@ -3,7 +3,9 @@
   "word": "口蜜腹剣",
   "reading": "こうみつふっけん",
   "meaning": "口先では甘い言葉を並べながら、心の中では相手を陥れようと企んでいること。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "資治通鑑",
     "section": "唐紀三十一",
@@ -37,12 +39,20 @@
       "note": "口先を巧みにし顔つきを良くして人におもねること。必ずしも相手を罠にかける陰険さまでは含まない。"
     }
   ],
-  "related": ["menju-fukuhai", "kougen-reishoku"],
-  "refs": [],
+  "related": [
+    "menju-fukuhai",
+    "kougen-reishoku"
+  ],
+  "refs": [
+    {
+      "title": "資治通鑑/卷215（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷215"
+    }
+  ],
   "uncertain": [
     "出典は『資治通鑑』唐紀三十一とする説のほか、『新唐書』李林甫伝を挙げる辞典もある。",
     "原文の字形（「剣」と「劍」）や読み下しの細部にはテキストによる異同がある。",
     "読みには「こうみつふっけん」のほか「こうみつふくけん」もある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

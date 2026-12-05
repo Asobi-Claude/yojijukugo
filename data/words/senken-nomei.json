@@ -3,7 +3,9 @@
   "word": "先見之明",
   "reading": "せんけんのめい",
   "meaning": "物事が起こる前に、将来の成り行きや変化を鋭く見抜く見識・洞察力のこと。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": {
     "work": "後漢書",
     "section": "楊彪伝",
@@ -37,8 +39,16 @@
       "note": "世の人に先んじて憂い、人々のあとに楽しむという為政者の心構え。先見之明は予測の鋭さそのものを指す。"
     }
   ],
-  "related": ["sente-hissho", "senyu-koraku"],
-  "refs": [],
+  "related": [
+    "sente-hissho",
+    "senyu-koraku"
+  ],
+  "refs": [
+    {
+      "title": "後漢書/卷54（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/後漢書/卷54"
+    }
+  ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

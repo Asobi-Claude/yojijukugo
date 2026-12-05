@@ -3,7 +3,10 @@
   "word": "狐仮虎威",
   "reading": "こかこい",
   "meaning": "自分の実力ではなく、権力者や強者の威光を笠に着ていばり散らすこと。",
-  "themes": ["人間関係", "判断と心構え"],
+  "themes": [
+    "人間関係",
+    "判断と心構え"
+  ],
   "source": {
     "work": "戦国策",
     "section": "楚策一",
@@ -32,10 +35,17 @@
       "note": "狐仮虎威を日本語のことわざとして言い表したもの。意味はまったく同じ。"
     }
   ],
-  "related": ["bojaku-bujin"],
-  "refs": [],
+  "related": [
+    "bojaku-bujin"
+  ],
+  "refs": [
+    {
+      "title": "戰國策/楚/一（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/戰國策_(士禮居叢書本)/楚/一"
+    }
+  ],
   "uncertain": [
     "『戦国策』楚策一の該当原文は一次テキストでの直接照合が未完了のため original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

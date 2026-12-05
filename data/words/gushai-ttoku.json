@@ -3,7 +3,10 @@
   "word": "愚者一得",
   "reading": "ぐしゃいっとく",
   "meaning": "どれほど愚かな人であっても、あれこれ考えをめぐらせれば、たまには役に立つ良い考えを思いつくこと。",
-  "themes": ["学びと努力", "判断と心構え"],
+  "themes": [
+    "学びと努力",
+    "判断と心構え"
+  ],
   "source": {
     "work": "史記",
     "section": "淮陰侯列伝",
@@ -34,8 +37,16 @@
       "note": "本当に深い知恵を持つ人は、見かけはかえって愚か者のように落ち着いて見えること。愚者一得とは意味が異なる。"
     }
   ],
-  "related": ["daichi-jakugu", "kyoshintan-kai"],
-  "refs": [],
+  "related": [
+    "daichi-jakugu",
+    "kyoshintan-kai"
+  ],
+  "refs": [
+    {
+      "title": "史記/卷092（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷092"
+    }
+  ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

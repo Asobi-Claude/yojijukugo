@@ -3,7 +3,10 @@
   "word": "流水不腐",
   "reading": "りゅうすいふふ",
   "meaning": "流れ続ける水が腐らないように、絶えず動き働き続けているものは停滞せず健全さを保てるということ。",
-  "themes": ["学びと努力", "判断と心構え"],
+  "themes": [
+    "学びと努力",
+    "判断と心構え"
+  ],
   "source": {
     "work": "呂氏春秋",
     "section": "季春紀・尽数篇",
@@ -33,10 +36,18 @@
       "note": "古いものが去って新しいものに入れ替わること。流水不腐は「動き続けるから腐らない」という活動の継続に焦点を当てる。"
     }
   ],
-  "related": ["shinchin-taisha", "nisshin-geppo"],
-  "refs": [],
+  "related": [
+    "shinchin-taisha",
+    "nisshin-geppo"
+  ],
+  "refs": [
+    {
+      "title": "呂氏春秋/卷三（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/呂氏春秋/卷三"
+    }
+  ],
   "uncertain": [
     "原文の対句「戸枢不蠹」の「蠹」は、版本によって「螻」と記される場合がある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

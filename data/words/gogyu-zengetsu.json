@@ -3,7 +3,9 @@
   "word": "呉牛喘月",
   "reading": "ごぎゅうぜんげつ",
   "meaning": "過去のつらい経験や思い込みにとらわれて、恐れる必要のないものまで過剰に怖がり、取り越し苦労をすること。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": {
     "work": "世説新語",
     "section": "言語",
@@ -32,10 +34,17 @@
       "note": "疑いの心があると、何でもないものまで恐ろしく見えてしまうこと。呉牛喘月は特に過去のつらい記憶による過剰反応のニュアンスがある。"
     }
   ],
-  "related": ["gishin-anki"],
-  "refs": [],
+  "related": [
+    "gishin-anki"
+  ],
+  "refs": [
+    {
+      "title": "世說新語/言語（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/世說新語/言語"
+    }
+  ],
   "uncertain": [
     "「琉璃屏風」の素材についてはガラスとする解釈が一般的だが、水晶や雲母などの透光材と見る説もある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,10 @@
   "word": "意気揚々",
   "reading": "いきようよう",
   "meaning": "望みどおりにいって得意になり、元気よく誇らしげに振る舞うさま。",
-  "themes": ["人間関係", "判断と心構え"],
+  "themes": [
+    "人間関係",
+    "判断と心構え"
+  ],
   "source": {
     "work": "史記",
     "section": "管晏列伝",
@@ -36,8 +39,17 @@
       "note": "気力がすっかり衰えて元気がなくなること。意気揚々の対義語にあたる。"
     }
   ],
-  "related": ["ikishou-chin", "ikiken-kou", "yoyuusha-kushaku"],
-  "refs": [],
+  "related": [
+    "ikishou-chin",
+    "ikiken-kou",
+    "yoyuusha-kushaku"
+  ],
+  "refs": [
+    {
+      "title": "史記/卷062（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷062"
+    }
+  ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,9 @@
   "word": "従容自若",
   "reading": "しょうようじじゃく",
   "meaning": "どんな危急や重大事に直面しても、少しも慌てずゆったりと落ち着き払っているさま。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": {
     "work": "旧唐書",
     "section": "劉文静伝",
@@ -37,10 +39,19 @@
       "note": "落ち着いていて冷静な判断ができること。従容自若のほうが文語的で、危機や運命に立ち向かう態度の気品を強調する。"
     }
   ],
-  "related": ["taizen-jijaku", "chinchaku-reisei", "yoyuusha-kushaku"],
-  "refs": [],
+  "related": [
+    "taizen-jijaku",
+    "chinchaku-reisei",
+    "yoyuusha-kushaku"
+  ],
+  "refs": [
+    {
+      "title": "舊唐書/卷57（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷57"
+    }
+  ],
   "uncertain": [
     "日本の四字熟語辞典では特定の出典を挙げず「従容」と「自若」の結合として解説されることも多いが、四字の直接の用例として『旧唐書』劉文静伝（付・劉思礼）が確認できるため source に記載した。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

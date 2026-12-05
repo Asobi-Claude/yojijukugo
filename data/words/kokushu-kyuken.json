@@ -3,7 +3,9 @@
   "word": "刻舟求剣",
   "reading": "こくしゅうきゅうけん",
   "meaning": "時代や状況が変わっていることに気づかず、古い考え方や決まりに固執して融通が利かないことのたとえ。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": {
     "work": "呂氏春秋",
     "section": "察今",
@@ -32,10 +34,18 @@
       "note": "一度の偶然の幸運に味をしめ、古いやり方にこだわって進歩しないこと。刻舟求剣は、状況そのものが移動・変化していることへの無自覚さに焦点がある。"
     }
   ],
-  "related": ["shushu-taito", "rinki-ohen"],
-  "refs": [],
+  "related": [
+    "shushu-taito",
+    "rinki-ohen"
+  ],
+  "refs": [
+    {
+      "title": "呂氏春秋/卷十五（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/呂氏春秋/卷十五"
+    }
+  ],
   "uncertain": [
     "『呂氏春秋』の原文には「遽契其舟」とする版本と「遽刻其舟」とする版本がある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

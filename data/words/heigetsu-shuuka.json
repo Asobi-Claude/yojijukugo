@@ -3,7 +3,9 @@
   "word": "閉月羞花",
   "reading": "へいげつしゅうか",
   "meaning": "月も恥じて雲の陰に隠れ、花も気後れしてしぼんでしまうほど、女性の容姿が極めて美しいことのたとえ。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "西廂記",
     "section": "第一本第四折",
@@ -37,11 +39,21 @@
       "note": "君主が心を奪われて城や国を傾けるほどの美女。閉月羞花は自然物との対比による純粋な美の形容で、破滅のニュアンスはない。"
     }
   ],
-  "related": ["chingyora-kugan", "seishihou-shin", "meibou-koushi", "keisei-keikoku"],
-  "refs": [],
+  "related": [
+    "chingyora-kugan",
+    "seishihou-shin",
+    "meibou-koushi",
+    "keisei-keikoku"
+  ],
+  "refs": [
+    {
+      "title": "西廂記（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/西廂記/第1本"
+    }
+  ],
   "uncertain": [
     "『西廂記』は元代口語による雑劇の詞曲であり、定まった漢文の書き下し文がないため yomikudashi は null とした。",
     "貂蝉を「閉月」、楊貴妃を「羞花」に充てる逸話は後世の民間伝承や小説によって広まったものであり、語そのものの初出よりも後に結びついたとされる。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

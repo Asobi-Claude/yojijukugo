@@ -3,7 +3,10 @@
   "word": "三人成虎",
   "reading": "さんにんせいこ",
   "meaning": "まったく根拠のない嘘やデマでも、大勢の人が口をそろえて繰り返し言えば、ついには事実のように信じられてしまうこと。",
-  "themes": ["人間関係", "判断と心構え"],
+  "themes": [
+    "人間関係",
+    "判断と心構え"
+  ],
   "source": {
     "work": "戦国策",
     "section": "魏策",
@@ -33,10 +36,17 @@
       "note": "親孝行で知られる曽参が人殺しをしたという嘘も、三人に告げられると母さえ信じて逃げ出したという故事。三人成虎とほぼ同じ教訓を説く。"
     }
   ],
-  "related": ["gishin-anki"],
-  "refs": [],
+  "related": [
+    "gishin-anki"
+  ],
+  "refs": [
+    {
+      "title": "戰國策/魏/二（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/戰國策_(士禮居叢書本)/魏/二"
+    }
+  ],
   "uncertain": [
     "『戦国策』魏策（および『韓非子』内儲説上）の該当原文は一次テキストでの直接照合が未完了のため original・yomikudashi を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

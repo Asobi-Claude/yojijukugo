@@ -3,7 +3,10 @@
   "word": "英姿颯爽",
   "reading": "えいしさっそう",
   "meaning": "すぐれた気品と勇ましさを備えた姿が、さわやかでりりしいさま。",
-  "themes": ["戦いと勝負", "人間関係"],
+  "themes": [
+    "戦いと勝負",
+    "人間関係"
+  ],
   "source": {
     "work": "丹青引贈曹将軍覇",
     "section": null,
@@ -36,11 +39,20 @@
       "note": "得意になって意気盛んな様子。英姿颯爽は立ち居振る舞いのりりしさと気品を指す。"
     }
   ],
-  "related": ["ikiyou-you", "ikiken-kou", "choushin-souku"],
-  "refs": [],
+  "related": [
+    "ikiyou-you",
+    "ikiken-kou",
+    "choushin-souku"
+  ],
+  "refs": [
+    {
+      "title": "丹青引贈曹霸將軍（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/丹青引贈曹霸將軍"
+    }
+  ],
   "uncertain": [
     "作者は唐の杜甫。詩題は『丹青引贈曹将軍覇』『丹青引贈曹覇将軍』など表記に揺れがある。",
     "原文の「來酣戰」を「猶酣戰」とするテキストがあり、読み下しも「来たり酣戦す」「酣戦より来たる」の両様がある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }
