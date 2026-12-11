@@ -3,7 +3,9 @@
   "word": "中原逐鹿",
   "reading": "ちゅうげんちくろく",
   "meaning": "多くの実力者が天下の覇権や主導権をめぐって激しく争うこと。",
-  "themes": ["戦いと勝負"],
+  "themes": [
+    "戦いと勝負"
+  ],
   "source": {
     "work": "史記",
     "section": "淮陰侯列伝",
@@ -38,10 +40,25 @@
       "note": "実力の伯仲した二人の英雄が激しく戦うこと。中原逐鹿は多数の実力者が覇権を競う場面に用いることが多い。"
     }
   ],
-  "related": ["gunyu-kakkyo"],
-  "refs": [],
+  "related": [
+    "gunyu-kakkyo"
+  ],
+  "refs": [
+    {
+      "title": "中原逐鹿（四字熟語辞典オンライン）",
+      "url": "https://yoji.jitenon.jp/yojid/1871"
+    },
+    {
+      "title": "史記 (維基文庫點校本)/卷092（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷092"
+    },
+    {
+      "title": "中原に鹿を逐う（デジタル大辞泉）（コトバンク）",
+      "url": "https://kotobank.jp/word/中原に鹿を逐う-567354"
+    }
+  ],
   "uncertain": [
     "『史記』淮陰侯列伝の原文は「秦失其鹿、天下共逐之」であり、「中原」の語は後世に結びついて定着したとされる（唐・魏徴の詩『述懐』にも「中原還逐鹿」の句がある）。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -3,7 +3,10 @@
   "word": "貧賤之交",
   "reading": "ひんせんのまじわり",
   "meaning": "貧しく身分の低かった頃に結んだ親しい交友関係。また、出世して裕福になっても決して忘れてはならない旧友との絆。",
-  "themes": ["人間関係", "判断と心構え"],
+  "themes": [
+    "人間関係",
+    "判断と心構え"
+  ],
   "source": {
     "work": "後漢書",
     "section": "宋弘伝",
@@ -37,11 +40,18 @@
       "note": "水と魚のように切り離せない親密な間柄。特に君臣や友人どうしの強い結びつきを指す。"
     }
   ],
-  "related": ["bakugyaku-notomo", "suigyono-majiwari"],
-  "refs": [],
-  "uncertain": [
-    "『後漢書』宋弘伝の本文では「貧賤之知不可忘」と「知」の字が使われており、後世の引用や伝承の中で「貧賤之交」の形が広まった。",
-    "確認済みの外部参照URLがないため refs は空配列にした。"
+  "related": [
+    "bakugyaku-notomo",
+    "suigyono-majiwari"
   ],
-  "status": "draft"
+  "refs": [
+    {
+      "title": "後漢書/卷26（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/後漢書/卷26"
+    }
+  ],
+  "uncertain": [
+    "『後漢書』宋弘伝の本文では「貧賤之知不可忘」と「知」の字が使われており、後世の引用や伝承の中で「貧賤之交」の形が広まった。"
+  ],
+  "status": "reviewed"
 }

@@ -37,11 +37,15 @@
     }
   ],
   "related": [],
-  "refs": [],
+  "refs": [
+    {
+      "title": "宋書/卷77（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/宋書/卷77"
+    }
+  ],
   "uncertain": [
     "「何由済」の読み下しには「何に由りてか済らん」「何によりてか済わん」など訓読に異同がある。",
-    "参照資料のページを直接開いて確認できていないため refs は空配列にした。",
     "原文は中国語版Wikisource『宋書』巻七十七（沈慶之伝）で確認し、本文を「謀之、事何由済」に改めた。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

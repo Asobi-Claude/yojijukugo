@@ -3,7 +3,9 @@
   "word": "断金之交",
   "reading": "だんきんのまじわり",
   "meaning": "固い金属をも断ち切るほど強く固い絆で結ばれた、きわめて親密な友情のこと。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "易経",
     "section": "繋辞上伝",
@@ -37,8 +39,17 @@
       "note": "魚と水のように切り離せない親密な関係。劉備と諸葛亮の故事に由来し、君臣関係や相棒関係にもよく使われる。"
     }
   ],
-  "related": ["suigyono-majiwari", "kanpouno-majiwari", "bakugyaku-notomo"],
-  "refs": [],
+  "related": [
+    "suigyono-majiwari",
+    "kanpouno-majiwari",
+    "bakugyaku-notomo"
+  ],
+  "refs": [
+    {
+      "title": "易傳/繫辭上（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/易傳/繫辭上"
+    }
+  ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -43,9 +43,18 @@
   "related": [
     "senryoi-sshitsu"
   ],
-  "refs": [],
+  "refs": [
+    {
+      "title": "史記 (維基文庫點校本)/卷092（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷092"
+    },
+    {
+      "title": "千慮の一得（デジタル大辞泉）（コトバンク）",
+      "url": "https://kotobank.jp/word/千慮の一得-551486"
+    }
+  ],
   "uncertain": [
     "『史記』の原文の字句は版本により「必」の有無や句読の切り方に微細な異同があるが、一般的な流布本に拠った。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

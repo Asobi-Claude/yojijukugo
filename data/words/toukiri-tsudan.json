@@ -35,10 +35,14 @@
     }
   ],
   "related": [],
-  "refs": [],
-  "uncertain": [
-    "単一の古典初出は未特定のため、sourceはnullとした。",
-    "本見出しを直接収録する信頼できる辞典URLを未確認のためrefsは空とした。"
+  "refs": [
+    {
+      "title": "当機立断（四字熟語辞典オンライン）",
+      "url": "https://yoji.jitenon.jp/yojib/849"
+    }
   ],
-  "status": "draft"
+  "uncertain": [
+    "単一の古典初出は未特定のため、sourceはnullとした。"
+  ],
+  "status": "reviewed"
 }

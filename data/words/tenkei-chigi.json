@@ -3,7 +3,9 @@
   "word": "天経地義",
   "reading": "てんけいちぎ",
   "meaning": "天地の変わらぬ法則のように、誰の目にも明らかで決して動かすことのできない正しい道理のこと。",
-  "themes": ["判断と心構え"],
+  "themes": [
+    "判断と心構え"
+  ],
   "source": {
     "work": "春秋左氏伝",
     "section": "昭公二十五年",
@@ -33,10 +35,18 @@
       "note": "私心がなく公平で正しいさま。天経地義は行動の態度ではなく、天地自然にも通じる普遍的な道理そのものを指す。"
     }
   ],
-  "related": ["jingi-reichi", "kokkifu-kurei"],
-  "refs": [],
+  "related": [
+    "jingi-reichi",
+    "kokkifu-kurei"
+  ],
+  "refs": [
+    {
+      "title": "春秋左氏傳/昭公（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公"
+    }
+  ],
   "uncertain": [
     "出典として『春秋左氏伝』昭公二十五年（「夫礼、天之経也、地之義也…」）を挙げる説と、『孝経』三才章（「夫孝、天之経也、地之義也…」）を挙げる説の両方がある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

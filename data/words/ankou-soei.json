@@ -9,7 +9,7 @@
   "source": {
     "work": "山園小梅",
     "section": null,
-    "original": null,
+    "original": "疎影横斜水清浅、暗香浮動月黄昏",
     "yomikudashi": null
   },
   "origin": [
@@ -34,10 +34,19 @@
     }
   ],
   "related": [],
-  "refs": [],
-  "uncertain": [
-    "林逋『山園小梅』の原文テキストを一次文献で直接照合していないため、original・yomikudashiはnullとした。",
-    "辞典URLは本四字熟語の直接見出しを確認できていないためrefsは空としている。"
+  "refs": [
+    {
+      "title": "暗香疎影（四字熟語辞典オンライン）",
+      "url": "https://yoji.jitenon.jp/yojie/2013"
+    },
+    {
+      "title": "山園小梅 (林逋)（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/山園小梅_(林逋)"
+    }
   ],
-  "status": "draft"
+  "uncertain": [
+    "原文は中国語版Wikisource『山園小梅 (林逋)』で確認した（「疏影橫斜水清淺，暗香浮動月黃昏」）。",
+    "読み下しは資料で確かめていないため yomikudashi は null にした。"
+  ],
+  "status": "reviewed"
 }

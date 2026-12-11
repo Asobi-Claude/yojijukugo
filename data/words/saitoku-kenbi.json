@@ -3,7 +3,10 @@
   "word": "才徳兼備",
   "reading": "さいとくけんび",
   "meaning": "優れた才能と立派な人徳の両方を兼ね備えていること。",
-  "themes": ["人間関係", "学びと努力"],
+  "themes": [
+    "人間関係",
+    "学びと努力"
+  ],
   "source": null,
   "origin": [
     "特定の古典の一節にそのままの形が見える語ではなく、「才徳（才能と人徳）」と「兼備（あわせ備える）」を組み合わせて作られた四字熟語である。能力の高さだけでなく人間としての徳も伴って初めて理想の人物といえる、という東アジアの人物観が四字に凝縮されている。",
@@ -32,10 +35,23 @@
       "note": "学問（文）と武芸（武）の両方に秀でていること。知力と体力・実技の両立を表す。"
     }
   ],
-  "related": ["saishoku-kenbi", "bunburyou-dou", "onko-tokujitsu"],
-  "refs": [],
+  "related": [
+    "saishoku-kenbi",
+    "bunburyou-dou",
+    "onko-tokujitsu"
+  ],
+  "refs": [
+    {
+      "title": "才徳兼備（四字熟語辞典オンライン）",
+      "url": "https://yoji.jitenon.jp/yojik/5458"
+    },
+    {
+      "title": "資治通鑑/卷001（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷001"
+    }
+  ],
   "uncertain": [
     "特定の漢籍出典が確認できないため source を null にした。なお、才と徳を並び論じる思想的背景として『資治通鑑』周紀一の司馬光の論評などが知られる。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

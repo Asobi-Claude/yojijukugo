@@ -1,6 +1,6 @@
 # 引き継ぎ: 四字熟語データの収集（Antigravity / Gemini 向け）
 
-最終更新: 2026-12-05
+最終更新: 2026-12-11
 
 ## あなたの仕事
 
@@ -79,7 +79,7 @@ node scripts/validate.mjs --status
 ## プロジェクトの現状（Claude Code から）
 
 - アプリ本体（ホーム、詳細、さがす、記録と復習、オフライン対応）は実装済み。`feat/app` ブランチ。
-- 2026-12-05 時点: 700語収集済み。参照資料のある631語を `reviewed` で公開済み、参照資料が取れなかった70語は `draft`（無理に足さない方針）。`node scripts/build.mjs --preview` で下書きも含めた確認用ビルド（`dist-preview/`、公開には使わない）。
+- 2026-12-11 時点: 701語（見本を含む）のうち692語を `reviewed` で公開済み。資料で確かめられなかった9語は `draft`（一覧と理由は `docs/remaining-drafts.md`）。`node scripts/build.mjs --preview` で下書きも含めた確認用ビルド（`dist-preview/`、公開には使わない）。
 - 次のタスク: (1) Antigravity で、表7〜9の追加300語を `draft` で収集（表ごとに別セッションで並行。表1〜6の400語は収集済み）、(2) Claude が参照資料と照らして確認・修正、(3) 利用者が読んで承認、(4) GitHub に push して Pages で公開。
 - 開発コマンド: `node --test tests/`（テスト）、`node scripts/validate.mjs --status`（データ検証）、`node scripts/build.mjs`（`dist/` を生成）、`node scripts/serve.mjs`（`http://localhost:8080`）。
 

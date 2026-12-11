@@ -3,7 +3,9 @@
   "word": "伯牙絶弦",
   "reading": "はくがぜつげん",
   "meaning": "自分の心を真に理解してくれた親友を失い、深く悲しんで嘆くこと。また、かけがえのない親友のたとえ。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "呂氏春秋",
     "section": "本味",
@@ -33,10 +35,23 @@
       "note": "互いに深く理解し合う理想の友情を指す点では通じるが、伯牙絶弦は理解者の死と深い哀惜に焦点がある。"
     }
   ],
-  "related": ["dankinno-majiwari", "kanpouno-majiwari", "bakugyaku-notomo"],
-  "refs": [],
+  "related": [
+    "dankinno-majiwari",
+    "kanpouno-majiwari",
+    "bakugyaku-notomo"
+  ],
+  "refs": [
+    {
+      "title": "呂氏春秋/卷十四（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/呂氏春秋/卷十四"
+    },
+    {
+      "title": "知音（デジタル大辞泉）（コトバンク）",
+      "url": "https://kotobank.jp/word/知音-565035"
+    }
+  ],
   "uncertain": [
     "同様の故事は『列子』湯問篇にも収められており、細部（高山・泰山、江河の表現など）に異同がある。出典として『呂氏春秋』と『列子』の双方を挙げる辞典もある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

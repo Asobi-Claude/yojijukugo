@@ -44,7 +44,12 @@
     "jigo-jitoku",
     "inga-oho"
   ],
-  "refs": [],
+  "refs": [
+    {
+      "title": "春秋左氏傳/襄公（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/春秋左氏傳/襄公"
+    }
+  ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }

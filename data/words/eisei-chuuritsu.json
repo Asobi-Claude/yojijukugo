@@ -33,9 +33,15 @@
   "related": [
     "fuhen-futou"
   ],
-  "refs": [],
-  "uncertain": [
-    "近代国際法の概念（permanent neutrality 等）を明治期以降に訳出した西洋由来の翻訳語であり、漢籍に出典がないため source を null にした。"
+  "refs": [
+    {
+      "title": "永世中立（日本大百科全書）（コトバンク）",
+      "url": "https://kotobank.jp/word/永世中立-35913"
+    }
   ],
-  "status": "draft"
+  "uncertain": [
+    "近代国際法の概念（permanent neutrality 等）を明治期以降に訳出した西洋由来の翻訳語であり、漢籍に出典がないため source を null にした。",
+    "「永世中立」という訳語が日本で定着した時期は確かめていない。"
+  ],
+  "status": "reviewed"
 }

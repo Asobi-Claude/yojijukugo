@@ -29,10 +29,14 @@
     }
   ],
   "related": [],
-  "refs": [],
-  "uncertain": [
-    "特定の古典出典を持たない強調表現のためsourceはnullとした。",
-    "本見出しを直接収録する信頼できる辞典URLを未確認のためrefsは空とした。"
+  "refs": [
+    {
+      "title": "痛快無比（四字熟語辞典オンライン）",
+      "url": "https://yoji.jitenon.jp/yojij/4778"
+    }
   ],
-  "status": "draft"
+  "uncertain": [
+    "特定の古典出典を持たない強調表現のためsourceはnullとした。"
+  ],
+  "status": "reviewed"
 }

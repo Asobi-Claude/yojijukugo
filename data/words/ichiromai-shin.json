@@ -38,9 +38,14 @@
     "yuuou-maishin",
     "ichiisen-shin"
   ],
-  "refs": [],
+  "refs": [
+    {
+      "title": "一路邁進（デジタル大辞泉）（コトバンク）",
+      "url": "https://kotobank.jp/word/一路邁進-433885"
+    }
+  ],
   "uncertain": [
     "特定の漢籍の故事に由来する語ではなく、「一路」と「邁進」を組み合わせた四字熟語であるため source を null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

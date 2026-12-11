@@ -3,7 +3,9 @@
   "word": "刀折矢尽",
   "reading": "とうせつしじん",
   "meaning": "武器や弾薬をすべて使い果たし、戦いを続ける手立てが完全になくなること。比喩的に、あらゆる手段を尽くして力尽きること。",
-  "themes": ["戦いと勝負"],
+  "themes": [
+    "戦いと勝負"
+  ],
   "source": {
     "work": "後漢書",
     "section": "皇甫張段列伝（段熲伝）",
@@ -37,11 +39,19 @@
       "note": "味方の助けがないまま独力で必死に戦うこと。まだ戦い続けている状態を指し、力尽きた結果までは含まない。"
     }
   ],
-  "related": ["kogunfun-tou", "zettaize-tsumei", "shimen-soka"],
-  "refs": [],
-  "uncertain": [
-    "直接の字句は『後漢書』段熲伝に見えるが、矢が尽き果てるまで戦う故事として『漢書』李陵伝の戦いぶりと結びつけて解説されることもある。",
-    "確認済みの外部参照URLがないため refs は空配列にした。"
+  "related": [
+    "kogunfun-tou",
+    "zettaize-tsumei",
+    "shimen-soka"
   ],
-  "status": "draft"
+  "refs": [
+    {
+      "title": "後漢書/卷65（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/後漢書/卷65"
+    }
+  ],
+  "uncertain": [
+    "直接の字句は『後漢書』段熲伝に見えるが、矢が尽き果てるまで戦う故事として『漢書』李陵伝の戦いぶりと結びつけて解説されることもある。"
+  ],
+  "status": "reviewed"
 }

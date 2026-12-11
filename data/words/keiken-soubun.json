@@ -3,11 +3,14 @@
   "word": "鶏犬相聞",
   "reading": "けいけんそうぶん",
   "meaning": "隣り合う村里や家々がすぐ近くに立ち並び、鶏や犬の鳴き声が互いに聞こえ合うほどのどかで平和なさま。",
-  "themes": ["人間関係", "判断と心構え"],
+  "themes": [
+    "人間関係",
+    "判断と心構え"
+  ],
   "source": {
     "work": "老子",
     "section": "第八十章",
-    "original": null,
+    "original": "隣国相望、鶏犬之声相聞、民至老死、不相往来。",
     "yomikudashi": null
   },
   "origin": [
@@ -32,11 +35,19 @@
       "note": "俗世を離れた平和で美しい理想郷。陶淵明『桃花源記』のなかでも「鶏犬相聞こゆ」の表現が用いられている。"
     }
   ],
-  "related": ["gofuu-juuu", "taiki-bansei"],
-  "refs": [],
+  "related": [
+    "gofuu-juuu",
+    "taiki-bansei"
+  ],
+  "refs": [
+    {
+      "title": "道德經 (王弼本)（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/道德經_(王弼本)"
+    }
+  ],
   "uncertain": [
-    "『老子』第八十章の該当原文は一次テキストでの直接照合が未完了のため original・yomikudashi を null にした。",
+    "原文は中国語版Wikisource『道德經 (王弼本)』第八十章で確認した。読み下しは確かめていないため null にした。",
     "読みは「けいけんそうぶん」のほか「けいけんそうもん」も行われる。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -28,10 +28,14 @@
     }
   ],
   "related": [],
-  "refs": [],
-  "uncertain": [
-    "特定の古典出典を持たない描写表現のためsourceはnullとした。",
-    "本見出しを直接収録する信頼できる辞典URLを未確認のためrefsは空とした。"
+  "refs": [
+    {
+      "title": "奇岩怪石（Weblio辞書）",
+      "url": "https://www.weblio.jp/content/奇岩怪石"
+    }
   ],
-  "status": "draft"
+  "uncertain": [
+    "特定の古典出典を持たない描写表現のためsourceはnullとした。"
+  ],
+  "status": "reviewed"
 }

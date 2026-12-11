@@ -45,9 +45,18 @@
     "isshokuso-kuhatsu",
     "fuuzenno-tomoshibi"
   ],
-  "refs": [],
+  "refs": [
+    {
+      "title": "一髪千鈞（四字熟語辞典オンライン）",
+      "url": "https://yoji.jitenon.jp/yojig/3209"
+    },
+    {
+      "title": "與孟尚書書（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/與孟尚書書"
+    }
+  ],
   "uncertain": [
     "語源としては唐・韓愈『与孟尚書書』の「其危如一髪引千鈞」のほか、先立つ類例として前漢の『漢書』枚乗伝の「以一縷之任、係千鈞之重」を挙げる説もある。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

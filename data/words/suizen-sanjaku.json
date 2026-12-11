@@ -30,10 +30,23 @@
     }
   ],
   "related": [],
-  "refs": [],
+  "refs": [
+    {
+      "title": "垂涎三尺（四字熟語辞典オンライン）",
+      "url": "https://yoji.jitenon.jp/yojid/1791"
+    },
+    {
+      "title": "垂涎（デジタル大辞泉）（コトバンク）",
+      "url": "https://kotobank.jp/word/垂涎-539536"
+    },
+    {
+      "title": "三戒（並序）（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/三戒（並序）"
+    }
+  ],
   "uncertain": [
     "「垂涎」の語は唐・柳宗元『三戒』等に見えるが、四字熟語「垂涎三尺」としての単一古典出典は未特定のためsourceはnullとした。",
-    "本見出しを直接収録する信頼できる辞典URLを未確認のためrefsは空とした。"
+    "四字熟語辞典オンラインは出典を南宋の張元幹とするが、原文は確かめていない。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -9,8 +9,8 @@
   ],
   "source": {
     "work": "伊洛淵源録",
-    "section": null,
-    "original": null,
+    "section": "巻一",
+    "original": "自再見周茂叔後、吟風弄月以帰、有吾与点也之意。",
     "yomikudashi": null
   },
   "origin": [
@@ -50,8 +50,8 @@
     }
   ],
   "uncertain": [
-    "出典には『伊洛淵源録』や『宋史』程顥伝などが挙げられるが、該当箇所の一次テキスト照合が未完了のため section・original・yomikudashi を null にした。",
-    "中国語版Wikisource『伊洛淵源録』巻1および『宋史』巻427（周敦頤伝）で程顥の言葉「自再見周茂叔後，吟風弄月以歸，有吾與點也之意」の原文を確認済み（source欄の補完は要レビュー）。"
+    "原文は中国語版Wikisource『伊洛淵源録』巻一と『宋史』巻四二七（周敦頤伝）で確認した。",
+    "読み下しは確かめていないため yomikudashi は null にした。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

@@ -30,10 +30,14 @@
     }
   ],
   "related": [],
-  "refs": [],
-  "uncertain": [
-    "特定の古典出典を持たない複合表現のためsourceはnullとした。",
-    "本見出しを直接収録する信頼できる辞典URLを未確認のためrefsは空とした。"
+  "refs": [
+    {
+      "title": "顔面蒼白（四字熟語辞典オンライン）",
+      "url": "https://yoji.jitenon.jp/yojii/4484"
+    }
   ],
-  "status": "draft"
+  "uncertain": [
+    "特定の古典出典を持たない複合表現のためsourceはnullとした。"
+  ],
+  "status": "reviewed"
 }

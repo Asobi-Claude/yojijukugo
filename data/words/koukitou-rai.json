@@ -3,7 +3,10 @@
   "word": "好機到来",
   "reading": "こうきとうらい",
   "meaning": "物事を行うのに絶好の機会、待望のチャンスがめぐってくること。",
-  "themes": ["戦いと勝負", "判断と心構え"],
+  "themes": [
+    "戦いと勝負",
+    "判断と心構え"
+  ],
   "source": null,
   "origin": [
     "特定の漢籍や故事に由来する言葉ではなく、「好機（よい機会）」と「到来（やってくること）」という二つの漢語を組み合わせて作られた四字熟語である。意味が明快で勢いがあるため、新聞記事やスポーツ実況、ビジネスなど現代のさまざまな場面で広く用いられている。",
@@ -32,8 +35,18 @@
       "note": "好機を逃さず、その場で素早く決断して行動に移すこと。"
     }
   ],
-  "related": ["senzai-ichigu", "toukiri-tsudan"],
-  "refs": [],
-  "uncertain": ["特定の漢籍出典が確認できないため source を null にした。"],
-  "status": "draft"
+  "related": [
+    "senzai-ichigu",
+    "toukiri-tsudan"
+  ],
+  "refs": [
+    {
+      "title": "好機到来（四字熟語辞典オンライン）",
+      "url": "https://yoji.jitenon.jp/yojid/1694"
+    }
+  ],
+  "uncertain": [
+    "特定の漢籍出典が確認できないため source を null にした。"
+  ],
+  "status": "reviewed"
 }

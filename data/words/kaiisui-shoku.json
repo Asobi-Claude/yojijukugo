@@ -41,9 +41,14 @@
     "senryoi-ttoku",
     "houon-kansha"
   ],
-  "refs": [],
+  "refs": [
+    {
+      "title": "史記 (維基文庫點校本)/卷092（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷092"
+    }
+  ],
   "uncertain": [
     "『史記』の原文「解衣衣我、推食食我」の読み下しでは、二つ目の「衣」を「きせ」、二つ目の「食」を「くらわしむ（くわしむ）」と動詞として読む。"
   ],
-  "status": "draft"
+  "status": "reviewed"
 }

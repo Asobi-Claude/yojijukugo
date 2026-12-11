@@ -31,10 +31,18 @@
     }
   ],
   "related": [],
-  "refs": [],
-  "uncertain": [
-    "「会心」の語源は『世説新語』言語篇とされるが、四字熟語「会心之作」としての単一古典出典は未特定のためsourceはnullとした。",
-    "本見出しを直接収録する信頼できる辞典URLを未確認のためrefsは空とした。"
+  "refs": [
+    {
+      "title": "会心の作（Weblio辞書）",
+      "url": "https://www.weblio.jp/content/会心の作"
+    },
+    {
+      "title": "世說新語/言語（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/世說新語/言語"
+    }
   ],
-  "status": "draft"
+  "uncertain": [
+    "「会心」の語源は『世説新語』言語篇とされるが、四字熟語「会心之作」としての単一古典出典は未特定のためsourceはnullとした。"
+  ],
+  "status": "reviewed"
 }

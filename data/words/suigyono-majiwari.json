@@ -3,7 +3,9 @@
   "word": "水魚之交",
   "reading": "すいぎょのまじわり",
   "meaning": "魚と水のように切り離すことができず、互いに欠かすことのできないきわめて親密な間柄のこと。",
-  "themes": ["人間関係"],
+  "themes": [
+    "人間関係"
+  ],
   "source": {
     "work": "三国志",
     "section": "蜀書・諸葛亮伝",
@@ -35,8 +37,21 @@
       "note": "心に逆らうところのない、気の合う親友のこと。『荘子』に由来し、君臣関係よりも対等な友人に用いる。"
     }
   ],
-  "related": ["sanko-norei", "dankinno-majiwari", "kanpouno-majiwari"],
-  "refs": [],
+  "related": [
+    "sanko-norei",
+    "dankinno-majiwari",
+    "kanpouno-majiwari"
+  ],
+  "refs": [
+    {
+      "title": "三國志/卷35（中国語版Wikisource）",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷35"
+    },
+    {
+      "title": "水魚の交わり（デジタル大辞泉）（コトバンク）",
+      "url": "https://kotobank.jp/word/水魚の交わり-539621"
+    }
+  ],
   "uncertain": [],
-  "status": "draft"
+  "status": "reviewed"
 }
